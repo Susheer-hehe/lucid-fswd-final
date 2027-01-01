@@ -1,0 +1,64 @@
+﻿{
+    "run_id":  53129338882,
+    "head_sha":  "ea2ad4bff4aa108b0b42caaab98b21e15a2429f0",
+    "html_url":  "https://github.com/Susheer-hehe/lucid-fswd-final/actions/runs/53129338882/job/164522028063",
+    "conclusion":  "success",
+    "steps":  [
+                  {
+                      "name":  "Set up job",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  1,
+                      "started_at":  "2027-01-01T11:03:25Z",
+                      "completed_at":  "2027-01-01T11:03:25Z"
+                  },
+                  {
+                      "name":  "Run actions/checkout@v4",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  2,
+                      "started_at":  "2027-01-01T11:03:25Z",
+                      "completed_at":  "2027-01-01T11:03:27Z"
+                  },
+                  {
+                      "name":  "Build and start isolated stack",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  3,
+                      "started_at":  "2027-01-01T11:03:27Z",
+                      "completed_at":  "2027-01-01T11:04:41Z"
+                  },
+                  {
+                      "name":  "Verify database, SSE, workers and failover",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  4,
+                      "started_at":  "2027-01-01T11:04:41Z",
+                      "completed_at":  "2027-01-01T11:04:58Z"
+                  },
+                  {
+                      "name":  "Run docker compose ps -a --format \u0027{{.Service}} {{.Status}}\u0027",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  5,
+                      "started_at":  "2027-01-01T11:04:58Z",
+                      "completed_at":  "2027-01-01T11:05:09Z"
+                  },
+                  {
+                      "name":  "Post Run actions/checkout@v4",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  10,
+                      "started_at":  "2027-01-01T11:05:09Z",
+                      "completed_at":  "2027-01-01T11:05:09Z"
+                  },
+                  {
+                      "name":  "Complete job",
+                      "status":  "completed",
+                      "conclusion":  "success",
+                      "number":  11,
+                      "started_at":  "2027-01-01T11:05:09Z",
+                      "completed_at":  "2027-01-01T11:05:09Z"
+                  }
+              ]
+}

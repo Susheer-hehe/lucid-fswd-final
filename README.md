@@ -73,24 +73,65 @@ The web folder contains the React application. The src folder contains the domai
 
 ## Network deployment in the lab
 
-Use Docker with Compose v2. In a fresh working copy run these commands.
+Use Node 22.12+ and Docker Compose v2 with Linux containers. If Windows virtualization is unavailable, use the private GitHub Actions **Docker proof** workflow on Ubuntu. It runs on pushes changing the deployment files. The runner is temporary and provides no permanent public URL. The release scan is a separate gate.
 
-    node scripts/setup.cjs
+### Start and inspect
+
+Run from the repository root in PowerShell. Keep the original .env for subsequent starts. Never commit credentials or print rendered Compose configuration.
+
+    if (!(Test-Path .env)) { node scripts/setup.cjs }
+    docker compose config --quiet
     docker build -t lucid:local .
-    docker compose up --no-build -d --wait
+    docker compose up --no-build -d --wait --wait-timeout 150
     docker compose ps
+    curl.exe -fsS http://127.0.0.1:8080/health
+    curl.exe -fsS http://127.0.0.1:8080/ready
 
-Setup generates an untracked .env file once. Use its role passwords for the network profile. The NGINX address is http://127.0.0.1:8080/. The two services use PostgreSQL and Redis. Open Grafana at http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD. Open the Lucid dashboard. Prometheus runs at http://127.0.0.1:9090/. PostgreSQL runs ops/schema.sql when its named volume is first created. Stop the stack with docker compose down to retain the database.
+For Bash substitute `test -f .env || node scripts/setup.cjs` and `curl`. Leave IMAGE unset for the local build. For releases pull the approved immutable IMAGE reference first.
 
-Set BASE_URL to http://127.0.0.1:8080 using export BASE_URL=http://127.0.0.1:8080 in bash or $env:BASE_URL="http://127.0.0.1:8080" in PowerShell. Run network clients as follows.
+| Service | Address and purpose |
+|---|---|
+| React through NGINX | http://127.0.0.1:8080/ in separate keeper, Iris and Echo profiles with role passwords from .env |
+| NestJS | http://127.0.0.1:8080/docs and http://127.0.0.1:8080/docs-json for OpenAPI |
+| Events | Authenticated GET /api/dive/{id}/feed?after={cursor} using the role-specific snapshot version |
+| Grafana | http://127.0.0.1:3100/ using admin and GRAFANA_PASSWORD |
+| Prometheus | http://prometheus:9090 on the internal Compose network. No published host port. |
+| Storage | db:5432 and cache:6379 on the private data network, with no host ports |
 
-    node --env-file=.env scripts/rehearsal.cjs
-    node --env-file=.env scripts/field.cjs
-    node --env-file=.env scripts/load.cjs
+NGINX routes static content to the React frontend and API calls to east and west. Docker DNS refreshes addresses. Streaming uses HTTP/1.1 without response buffering. After a lost acknowledgement check the receipt using the original command key before retrying.
+
+The Compose APIs and workers require PostgreSQL. The standalone SQL.js fallback is disabled in this profile. PostgreSQL loads the initial schema on a fresh volume. Startup uses a database advisory lock to serialize TypeORM migrations. Readiness queries the dive table. Worker health requires a recent heartbeat from the Redis and database loop. The pg, stream, history and dashboards volumes retain PostgreSQL, Redis AOF, Prometheus and Grafana data.
+
+### Operational checks
+
+    docker compose exec -T db psql -U logic -d logic -c "SELECT name FROM migrations"
+    docker compose exec -T db psql -U logic -d logic -c "SELECT count(*) AS decisions, count(receipt) AS receipts FROM decision"
+    docker compose exec -T cache redis-cli XINFO CONSUMERS lucid:dispatch loom
+    docker compose exec -T prometheus wget -qO- http://127.0.0.1:9090/-/ready
+    docker compose exec -T edge nginx -t
+    $env:BASE_URL="http://127.0.0.1:8080"
+    node --env-file=.env scripts/gate.cjs
+
+For Bash use `export BASE_URL=http://127.0.0.1:8080`. The gate opens a rehearsal and checks privacy and three worker effects. In an isolated Lantern deployment only, run this additional test. It stops west during a sealed pair, submits through the survivor, restarts west, then checks SSE and database records.
+
+    node --env-file=.env scripts/docker-proof.cjs
+
+### Shutdown and troubleshooting
+
+    docker compose stop
+    docker compose start
+    docker compose down
+
+Stop and start retain containers. Down removes containers and retains named volumes. Avoid the volumes flag on installations containing records.
+
+- For missing configuration, check .env and run docker compose config --quiet. Do not replace credentials for an existing volume.
+- For 502 errors or readiness timeouts, run docker compose ps -a and docker compose logs --tail 50 east west edge db. Confirm the migration and /ready. Use docker compose start west after an interrupted drill.
+- For delayed effects, inspect docker compose logs --tail 50 loom loom2 and the Redis group. Run docker compose run --rm --no-deps loom node dist/worker.js --reconcile only after confirming missing effects.
+- For an expired stream, renew the session, fetch the current role projection and reconnect using its cursor. The edge hides /metrics.
 
 ## Release environment
 
-Retain .github when importing the repository. GitHub Actions uses GHCR on main. Use a private repository with package publishing permission. Configure the dream environment with approvals and an isolated trusted Linux runner labelled lucid with Docker Compose, curl and registry pull access. RELEASE_DIR points to a private directory outside the checkout with a separately generated .env. Set ENABLE_RELEASE to yes only on the intended repository. The script uses the lucid Compose project and the local ports above.
+Retain .github when importing the repository. GitHub Actions uses GHCR on main. Use a private repository with package publishing permission. Configure the staging and examination environments with approvals and an isolated trusted Linux runner labelled lucid with Docker Compose, curl and registry pull access. RELEASE_DIR points to a private directory outside the checkout with a separately generated .env. Set ENABLE_RELEASE to yes only on the intended repository. The script uses the lucid Compose project and the local ports above.
 
 Use an isolated lab environment. Exclude private credentials, access tokens, development databases and dependency folders from submissions.
 
@@ -123,7 +164,7 @@ The full run tests both local atlases, a real temporary PostgreSQL cluster, two 
 
 For Docker after Windows restarts, use a clean local checkout with Docker Desktop running. If .env is absent run node scripts/setup.cjs once. Use docker compose config --quiet followed by docker compose up --build -d --wait and visit http://127.0.0.1:8080. Use separate Compose projects and databases for different atlases. The default is Lantern. Set ATLAS_FILE=data/tidal.json for the other profile. The internal metrics endpoint is reserved for the isolated Compose network. Direct local servers require keeper authorization for metrics. Do not enable INTERNAL_METRICS on directly exposed APIs. The Docker runtime was not exercised in this audit.
 
-## Part C · distributed demonstration
+## Part C - distributed demonstration
 
 See Part-C-Audit.md for limitations. Use Bash in an isolated checkout. Set up Docker Desktop after Windows has been restarted by the operator. Never run fault scripts on a shared stack.
 
@@ -161,7 +202,7 @@ The harness creates an isolated, persistent PostgreSQL data directory under TEMP
 
 Final run passed 17 checks. An earlier assertion incorrectly counted correction dispatches as original outbox rows. The corrected check separately requires eight rows for each of sequences 0, 1 and 2. This is restart persistence, not backup restoration. Redis delivery and Docker were outside the audit.
 
-## Part D · live demonstration and viva
+## Part D - live demonstration and viva
 
 Open the [live guide](part-d/guide.md), [engineering board and self-review](part-d/engineering.md) and [three decision records](part-d/adr/). Copy the [appeal template](part-d/template/) to a new case folder on a fresh branch. Record and commit the prediction, reasoning and falsifier before executing the changed input.
 
@@ -171,3 +212,9 @@ Open the [live guide](part-d/guide.md), [engineering board and self-review](part
 4. For the viva, explain Tidal L under Iris sending. Two equal tickets give 7 and 10, hence 17/2. The guide traces both histories, tile indexes, the upper bound and a second optimal witness.
 
 The live changes, interruption and examiner ruling are pending. Keep the completed bundle private and omit credentials.
+
+### Remote Docker verification
+
+[Ubuntu run 53129338882](https://github.com/Susheer-hehe/lucid-fswd-final/actions/runs/53129338882) passed at commit ea2ad4b. All ten services were healthy. PostgreSQL 17.12 recorded migration Performance1800000000000. NGINX reached both replicas, served a sealed pair while west was stopped, and reached both after restart. SSE resumed at private version 3. Three durable effects and two Redis consumers were verified. See [runner evidence](evidence/docker/runner.txt). The temporary environment was removed after verification.
+
+The separate [release workflow](https://github.com/Susheer-hehe/lucid-fswd-final/actions/runs/53129338888) blocked promotion at the image scan. Its scan.json reported 47 HIGH and 2 CRITICAL vulnerability entries. Resolve and rescan before release. Windows Docker Desktop was not used.
