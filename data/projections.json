@@ -1,0 +1,174 @@
+{
+  "keeper": {
+    "Asleep": [
+      "phase",
+      "version",
+      "title"
+    ],
+    "Dreaming": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "parent"
+    ],
+    "Awake": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "parent"
+    ],
+    "Published": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "review",
+      "parent"
+    ]
+  },
+  "iris": {
+    "Asleep": [
+      "phase",
+      "version",
+      "title"
+    ],
+    "Dreaming": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ],
+    "Awake": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ],
+    "Published": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "review",
+      "parent"
+    ]
+  },
+  "echo": {
+    "Asleep": [
+      "phase",
+      "version",
+      "title"
+    ],
+    "Dreaming": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ],
+    "Awake": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ],
+    "Published": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "review",
+      "parent"
+    ]
+  },
+  "audience": {
+    "Asleep": [],
+    "Dreaming": [],
+    "Awake": [],
+    "Published": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "world",
+      "channel",
+      "trace",
+      "pending",
+      "draw",
+      "result",
+      "review",
+      "parent"
+    ]
+  },
+  "signal": [
+    "prefix",
+    "own",
+    "message",
+    "key"
+  ]
+}

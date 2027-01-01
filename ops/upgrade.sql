@@ -1,0 +1,17 @@
+﻿ALTER TABLE decision ADD COLUMN IF NOT EXISTS receipt text;
+ALTER TABLE decision ADD CONSTRAINT valid_actor CHECK(actor IN ('keeper','iris','echo'));
+ALTER TABLE decision ADD CONSTRAINT positive_version CHECK(version>0);
+ALTER TABLE dive ADD CONSTRAINT valid_identity CHECK(id ~ '^[a-z0-9-]{1,40}$');
+CREATE UNIQUE INDEX seat_beat ON decision(dive,actor,(((snapshot::jsonb->>'version')::int)/2)) WHERE command::jsonb->>'action'='choose';
+ALTER TABLE dispatch ADD COLUMN interpretation integer NOT NULL DEFAULT 0, ADD COLUMN kind text NOT NULL DEFAULT 'score', ADD COLUMN context text NOT NULL DEFAULT '', ADD COLUMN created timestamptz DEFAULT now(), ADD COLUMN attempts int NOT NULL DEFAULT 0, ADD COLUMN quarantine boolean NOT NULL DEFAULT false;
+ALTER TABLE bulletin ADD COLUMN interpretation integer NOT NULL DEFAULT 0, ADD COLUMN kind text NOT NULL DEFAULT 'score';
+ALTER TABLE dispatch ADD UNIQUE(dive,version,interpretation,kind), ADD FOREIGN KEY(dive,version) REFERENCES decision(dive,version);
+ALTER TABLE bulletin ADD UNIQUE(dive,version,interpretation,kind), ADD FOREIGN KEY(dive,version) REFERENCES decision(dive,version);
+CREATE INDEX relay_queue ON dispatch(created) WHERE NOT sent;
+CREATE TABLE correction(revision text NOT NULL,seq integer NOT NULL CHECK(seq>0),world text NOT NULL,first int NOT NULL,ending int NOT NULL,tiles jsonb NOT NULL,author text NOT NULL CHECK(author='keeper'),reason text NOT NULL CHECK(length(trim(reason))>0),PRIMARY KEY(revision,seq),CHECK(first>=1 AND ending>first AND ending<=4 AND jsonb_array_length(tiles)=ending-first));
+CREATE FUNCTION immutable_correction() RETURNS trigger LANGUAGE plpgsql AS $$BEGIN RAISE EXCEPTION 'append only'; END$$;
+CREATE TRIGGER archive_only BEFORE UPDATE OR DELETE ON correction FOR EACH ROW EXECUTE FUNCTION immutable_correction();
+CREATE TABLE sessions(id uuid PRIMARY KEY,actor text NOT NULL,expires timestamptz NOT NULL,revoked boolean NOT NULL DEFAULT false);
+CREATE TABLE analysis(id uuid PRIMARY KEY,dive text REFERENCES dive(id),revision text NOT NULL,channel text NOT NULL,interpretation int NOT NULL,atlas jsonb NOT NULL,ordering jsonb NOT NULL,progress int NOT NULL DEFAULT 0,checkpoint jsonb NOT NULL DEFAULT '[]',status text NOT NULL DEFAULT 'queued',lease timestamptz,owner text,fence int NOT NULL DEFAULT 0,result jsonb);
+CREATE TABLE poison(id text PRIMARY KEY,reason text NOT NULL);
+CREATE INDEX decision_history ON decision(dive,version DESC) INCLUDE(actor,"at");

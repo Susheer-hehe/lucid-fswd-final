@@ -1,0 +1,32 @@
+{
+  "title": "One shared vertex",
+  "weights": [
+    2,
+    5
+  ],
+  "sendAfter": 1,
+  "worlds": [
+    {
+      "id": "A",
+      "place": "Landing",
+      "iris": "01",
+      "echo": "10",
+      "link": "clear",
+      "tiles": [
+        "+X-X",
+        "-XXX"
+      ]
+    },
+    {
+      "id": "B",
+      "place": "Arch",
+      "iris": "01",
+      "echo": "00",
+      "link": "clear",
+      "tiles": [
+        "-X+X",
+        "+XXX"
+      ]
+    }
+  ]
+}

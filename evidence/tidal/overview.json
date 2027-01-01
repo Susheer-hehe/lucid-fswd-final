@@ -1,0 +1,620 @@
+{
+  "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+  "keeper": {
+    "paths": [
+      {
+        "world": "K",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "01",
+            "index": 1,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "L",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "1",
+              "0"
+            ],
+            "pair": "01",
+            "index": 1,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "M",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "1",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "01",
+            "index": 1,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "N",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "1",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "P",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "1",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "01",
+            "index": 1,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "Q",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "01",
+            "index": 1,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "R",
+        "max": 10,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 3,
+            "signals": [
+              "1",
+              "0"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 3,
+            "total": 10,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      }
+    ],
+    "impossible": [],
+    "conflicts": [
+      {
+        "mode": "silent",
+        "key": "echo/10/0/_",
+        "prior": {
+          "world": "K",
+          "bit": 1
+        },
+        "choice": {
+          "world": "M",
+          "bit": 0
+        }
+      },
+      {
+        "mode": "iris",
+        "key": "echo/10/0/0",
+        "prior": {
+          "world": "K",
+          "bit": 1
+        },
+        "choice": {
+          "world": "M",
+          "bit": 0
+        }
+      },
+      {
+        "mode": "echo",
+        "key": "echo/10/0/_",
+        "prior": {
+          "world": "K",
+          "bit": 1
+        },
+        "choice": {
+          "world": "M",
+          "bit": 0
+        }
+      }
+    ],
+    "floor": 10
+  },
+  "summary": [
+    {
+      "mode": "silent",
+      "underwater": false,
+      "count": 174,
+      "pure": 5,
+      "value": "25/3",
+      "gain": "0",
+      "worst": [
+        "K/clear",
+        "L/lost",
+        "M/clear",
+        "N/clear"
+      ]
+    },
+    {
+      "mode": "iris",
+      "underwater": false,
+      "count": 364,
+      "pure": 7,
+      "value": "17/2",
+      "gain": "1/6",
+      "worst": [
+        "L/lost",
+        "R/lost"
+      ]
+    },
+    {
+      "mode": "echo",
+      "underwater": false,
+      "count": 364,
+      "pure": 7,
+      "value": "17/2",
+      "gain": "1/6",
+      "worst": [
+        "L/lost",
+        "R/lost"
+      ]
+    },
+    {
+      "mode": "iris",
+      "underwater": true,
+      "count": 1568,
+      "pure": 5,
+      "value": "25/3",
+      "gain": "0",
+      "worst": [
+        "K/clear",
+        "K/lost",
+        "L/lost",
+        "M/clear",
+        "M/lost",
+        "N/lost"
+      ]
+    },
+    {
+      "mode": "echo",
+      "underwater": true,
+      "count": 1054,
+      "pure": 5,
+      "value": "25/3",
+      "gain": "0",
+      "worst": [
+        "K/lost",
+        "L/lost",
+        "M/clear",
+        "M/lost",
+        "N/clear",
+        "N/lost",
+        "Q/lost"
+      ]
+    }
+  ],
+  "recommended": "iris",
+  "checks": [
+    "ACCEPT silent false 174 25/3",
+    "ACCEPT iris false 364 17/2",
+    "ACCEPT echo false 364 17/2",
+    "ACCEPT iris true 1568 25/3",
+    "REJECT Lower bound fails in K/clear",
+    "ACCEPT echo true 1054 25/3"
+  ],
+  "metrics": [
+    {
+      "mode": "silent",
+      "underwater": false,
+      "explored": 8413,
+      "equivalent": 555,
+      "fractures": 3445,
+      "complete": 174,
+      "count": 174,
+      "ms": 9.095199999999977,
+      "peakRSSKiB": 64428
+    },
+    {
+      "mode": "iris",
+      "underwater": false,
+      "explored": 164645,
+      "equivalent": 15462,
+      "fractures": 66008,
+      "complete": 728,
+      "count": 364,
+      "ms": 109.05469999999991,
+      "peakRSSKiB": 75408
+    },
+    {
+      "mode": "echo",
+      "underwater": false,
+      "explored": 125221,
+      "equivalent": 11074,
+      "fractures": 50684,
+      "complete": 728,
+      "count": 364,
+      "ms": 75.6923999999999,
+      "peakRSSKiB": 75848
+    },
+    {
+      "mode": "iris",
+      "underwater": true,
+      "explored": 884039,
+      "equivalent": 41712,
+      "fractures": 396808,
+      "complete": 3136,
+      "count": 1568,
+      "ms": 444.61069999999995,
+      "peakRSSKiB": 75932
+    },
+    {
+      "mode": "echo",
+      "underwater": true,
+      "explored": 462431,
+      "equivalent": 20106,
+      "fractures": 208778,
+      "complete": 2108,
+      "count": 1054,
+      "ms": 242.27030000000013,
+      "peakRSSKiB": 87464
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "First rehearsal",
+  "weights": [
+    2,
+    5
+  ],
+  "sendAfter": 1,
+  "worlds": [
+    {
+      "id": "A",
+      "place": "Landing",
+      "iris": "01",
+      "echo": "10",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "-++X"
+      ]
+    },
+    {
+      "id": "B",
+      "place": "Vault",
+      "iris": "01",
+      "echo": "10",
+      "link": "clear",
+      "tiles": [
+        "+--+",
+        "--+X"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules
+dist
+public
+*.sqlite*
+.env
+.git
+coverage
+*.log
+
+exports/
+*.zip
+.env.*
+*.pem
+*.key
+playwright-report/
+test-results/

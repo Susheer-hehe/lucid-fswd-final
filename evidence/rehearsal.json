@@ -1,0 +1,209 @@
+[
+  {
+    "world": "A",
+    "trace": [
+      {
+        "iris": 1,
+        "echo": 0
+      },
+      {
+        "iris": 0,
+        "echo": 1
+      }
+    ],
+    "local": {
+      "iris": [
+        {
+          "key": "iris/0//_",
+          "choice": 1
+        },
+        {
+          "key": "iris/01/1/_",
+          "choice": 0
+        }
+      ],
+      "echo": [
+        {
+          "key": "echo/1//_",
+          "choice": 0
+        },
+        {
+          "key": "echo/10/0/_",
+          "choice": 1
+        }
+      ]
+    },
+    "total": 5,
+    "eligible": 5,
+    "broken": false,
+    "fracture": null,
+    "log": [
+      {
+        "beat": 1,
+        "signals": [
+          "0",
+          "1"
+        ],
+        "pair": "10",
+        "index": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "fracture": null
+      },
+      {
+        "beat": 2,
+        "signals": [
+          "1",
+          "0"
+        ],
+        "pair": "01",
+        "index": 1,
+        "tile": "+",
+        "points": 5,
+        "total": 5,
+        "broken": false,
+        "fracture": null
+      }
+    ]
+  },
+  {
+    "world": "A",
+    "trace": [
+      {
+        "iris": 1,
+        "echo": 0
+      },
+      {
+        "iris": 1,
+        "echo": 1
+      }
+    ],
+    "local": {
+      "iris": [
+        {
+          "key": "iris/0//_",
+          "choice": 1
+        },
+        {
+          "key": "iris/01/1/_",
+          "choice": 1
+        }
+      ],
+      "echo": [
+        {
+          "key": "echo/1//_",
+          "choice": 0
+        },
+        {
+          "key": "echo/10/0/_",
+          "choice": 1
+        }
+      ]
+    },
+    "total": 0,
+    "eligible": null,
+    "broken": true,
+    "fracture": "Beat 2: X",
+    "log": [
+      {
+        "beat": 1,
+        "signals": [
+          "0",
+          "1"
+        ],
+        "pair": "10",
+        "index": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "fracture": null
+      },
+      {
+        "beat": 2,
+        "signals": [
+          "1",
+          "0"
+        ],
+        "pair": "11",
+        "index": 3,
+        "tile": "X",
+        "points": 0,
+        "total": 0,
+        "broken": true,
+        "fracture": "Beat 2: X"
+      }
+    ]
+  },
+  {
+    "world": "B",
+    "trace": [
+      {
+        "iris": 1,
+        "echo": 0
+      },
+      {
+        "iris": 0,
+        "echo": 1
+      }
+    ],
+    "local": {
+      "iris": [
+        {
+          "key": "iris/0//_",
+          "choice": 1
+        },
+        {
+          "key": "iris/01/1/_",
+          "choice": 0
+        }
+      ],
+      "echo": [
+        {
+          "key": "echo/1//_",
+          "choice": 0
+        },
+        {
+          "key": "echo/10/0/_",
+          "choice": 1
+        }
+      ]
+    },
+    "total": 0,
+    "eligible": null,
+    "broken": true,
+    "fracture": "Beat 2: consecutive misses",
+    "log": [
+      {
+        "beat": 1,
+        "signals": [
+          "0",
+          "1"
+        ],
+        "pair": "10",
+        "index": 2,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": false,
+        "fracture": null
+      },
+      {
+        "beat": 2,
+        "signals": [
+          "1",
+          "0"
+        ],
+        "pair": "01",
+        "index": 1,
+        "tile": "-",
+        "points": 0,
+        "total": 0,
+        "broken": true,
+        "fracture": "Beat 2: consecutive misses"
+      }
+    ]
+  }
+]

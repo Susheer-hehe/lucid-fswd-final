@@ -1,0 +1,220 @@
+{
+  "keeper": [
+    {
+      "world": "A",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "local": {
+        "iris": [
+          {
+            "key": "iris/0//_",
+            "choice": 0
+          },
+          {
+            "key": "iris/01/0/_",
+            "choice": 0
+          }
+        ],
+        "echo": [
+          {
+            "key": "echo/1//_",
+            "choice": 0
+          },
+          {
+            "key": "echo/10/0/_",
+            "choice": 0
+          }
+        ]
+      },
+      "total": 2,
+      "eligible": 2,
+      "broken": false,
+      "fracture": null,
+      "log": [
+        {
+          "beat": 1,
+          "signals": [
+            "0",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 2,
+          "total": 2,
+          "broken": false,
+          "fracture": null
+        },
+        {
+          "beat": 2,
+          "signals": [
+            "1",
+            "0"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 2,
+          "broken": false,
+          "fracture": null
+        }
+      ]
+    },
+    {
+      "world": "B",
+      "trace": [
+        {
+          "iris": 1,
+          "echo": 0
+        },
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "local": {
+        "iris": [
+          {
+            "key": "iris/0//_",
+            "choice": 1
+          },
+          {
+            "key": "iris/01/1/_",
+            "choice": 0
+          }
+        ],
+        "echo": [
+          {
+            "key": "echo/0//_",
+            "choice": 0
+          },
+          {
+            "key": "echo/00/0/_",
+            "choice": 0
+          }
+        ]
+      },
+      "total": 7,
+      "eligible": 7,
+      "broken": false,
+      "fracture": null,
+      "log": [
+        {
+          "beat": 1,
+          "signals": [
+            "0",
+            "0"
+          ],
+          "pair": "10",
+          "index": 2,
+          "tile": "+",
+          "points": 2,
+          "total": 2,
+          "broken": false,
+          "fracture": null
+        },
+        {
+          "beat": 2,
+          "signals": [
+            "1",
+            "0"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 5,
+          "total": 7,
+          "broken": false,
+          "fracture": null
+        }
+      ]
+    }
+  ],
+  "good": {
+    "prefix": {
+      "iris/0//_": 0
+    },
+    "continuation": {
+      "pay": [
+        2,
+        5
+      ],
+      "policy": {
+        "echo/0//_": 0,
+        "echo/1//_": 0,
+        "iris/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/10/0/_": 0,
+        "iris/01/0/_": 0
+      },
+      "table": "echo/0//_=0\necho/00/0/_=0\necho/1//_=0\necho/10/0/_=0\niris/0//_=0\niris/01/0/_=0",
+      "floor": 2,
+      "sum": 7
+    }
+  },
+  "bad": {
+    "prefix": {
+      "iris/0//_": 1
+    },
+    "obstruction": [
+      "A"
+    ]
+  },
+  "map": [
+    [
+      {
+        "world": "A",
+        "link": "clear",
+        "iris": "iris/0//_",
+        "echo": "echo/1//_",
+        "allowed": [
+          "00",
+          "10"
+        ],
+        "chosen": "00"
+      },
+      {
+        "world": "B",
+        "link": "clear",
+        "iris": "iris/0//_",
+        "echo": "echo/0//_",
+        "allowed": [
+          "00",
+          "10"
+        ],
+        "chosen": "00"
+      }
+    ],
+    [
+      {
+        "world": "A",
+        "link": "clear",
+        "iris": "iris/01/0/_",
+        "echo": "echo/10/0/_",
+        "allowed": [
+          "00"
+        ],
+        "chosen": "00"
+      },
+      {
+        "world": "B",
+        "link": "clear",
+        "iris": "iris/01/0/_",
+        "echo": "echo/00/0/_",
+        "allowed": [
+          "00"
+        ],
+        "chosen": "00"
+      }
+    ]
+  ]
+}
