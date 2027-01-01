@@ -146,3 +146,17 @@ See Part-C-Audit.md for limitations. Use Bash in an isolated checkout. Set up Do
 Run the appeal on a fresh atlas without prior corrections. Incident rehearsal deliberately deletes the isolated Redis stream and one derived effect. Keep credentials and backups outside source control. Migrations run at startup. The browser and /docs share the edge address. Use the Postman sign-in item with local variables. Choose commands use beat plus version (2 times beat minus 1), seat and bit. Existing files translate via scripts/field.cjs. For evidence GET /api/dive/appeal/evidence?beat=2&sequence=1. For corrected optimization POST /api/dive/appeal/jobs with channel and sequence, then GET /api/dive/appeal/jobs/{job} or POST its pause, resume or cancel suffix. Supply parent on a new opening to reference a published dive.
 
 Release only from a reviewed main branch with ENABLE_RELEASE=yes, protected examination environment and configured staging and examination runners. ops/release.sh retains the previous digest and uses the same database on rollback.
+
+## PostgreSQL-only verification
+
+Run in PowerShell using two free API ports 3991 and 3992 and database port 56491.
+
+    npm.cmd ci
+    npm.cmd run build
+    npm.cmd install --prefix "$env:TEMP\lucidpw" embedded-postgres@19.0.0-beta.20 --no-audit --no-fund
+    $env:NODE_PATH="$env:TEMP\lucidpw\node_modules"
+    node scripts/postgres-audit.cjs
+
+The harness creates an isolated, persistent PostgreSQL data directory under TEMP, runs two Nest API processes, injects a failure only in this test database, restarts the database and one API, then stops them. It does not use the default developer database. See evidence/distributed/postgres.json. No SQL.js tests are included. The API still defaults to SQL.js outside this harness when DATABASE_URL is absent.
+
+Final run passed 17 checks. An earlier assertion incorrectly counted correction dispatches as original outbox rows. The corrected check separately requires eight rows for each of sequences 0, 1 and 2. This is restart persistence, not backup restoration. Redis delivery and Docker were outside the audit.

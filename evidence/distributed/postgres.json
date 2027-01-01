@@ -1,0 +1,1267 @@
+{
+  "time": "2027-01-01T10:56:02.135Z",
+  "checks": [
+    "PostgreSQL migration on empty cluster, two API processes",
+    "Orphan decision rejected",
+    "Missing source version rejected by dispatch",
+    "Missing source version rejected by bulletin",
+    "Invalid dive name rejected in SQL",
+    "Simultaneous openings serialize for absent row",
+    "Invalid actor, version and duplicate key rejected",
+    "Seat race retains first seal and partner privacy",
+    "Duplicate concurrent second choice resolves once",
+    "Both seats use same beat across replicas",
+    "Rollback on injected outbox insert failure",
+    "Malformed, forbidden and stale operations leave state intact",
+    "Advisory lock blocks only matching dive",
+    "Final pair versus publication and durable response replay",
+    "Existing dive row lock blocks concurrent update",
+    "Archive overlap and immutable correction history",
+    "PostgreSQL and API restart preserve session, publication and journal"
+  ],
+  "failures": [],
+  "server": {
+    "version": "PostgreSQL 19.0 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+    "current_database": "postgres",
+    "inet_server_port": 56491
+  },
+  "migrations": [
+    {
+      "id": 1,
+      "timestamp": "1800000000000",
+      "name": "Performance1800000000000"
+    }
+  ],
+  "rejections": [
+    {
+      "code": "23503",
+      "constraint": "decision_dive_fkey"
+    },
+    {
+      "code": "23503",
+      "constraint": "dispatch_dive_version_fkey"
+    },
+    {
+      "code": "23503",
+      "constraint": "bulletin_dive_version_fkey"
+    },
+    {
+      "code": "23514",
+      "constraint": "valid_identity"
+    },
+    {
+      "code": "23514",
+      "constraint": "valid_actor"
+    },
+    {
+      "code": "23514",
+      "constraint": "positive_version"
+    },
+    {
+      "code": "23505",
+      "constraint": "decision_dive_key_key"
+    },
+    {
+      "code": "23505",
+      "constraint": "seat_beat"
+    },
+    {
+      "code": "P0001"
+    }
+  ],
+  "constraints": [
+    {
+      "relation": "migrations",
+      "conname": "PK_8c82d7f526340ab734260ea46be",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_atlas_not_null",
+      "definition": "NOT NULL atlas"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_channel_not_null",
+      "definition": "NOT NULL channel"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_checkpoint_not_null",
+      "definition": "NOT NULL checkpoint"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_dive_fkey",
+      "definition": "FOREIGN KEY (dive) REFERENCES dive(id)"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_fence_not_null",
+      "definition": "NOT NULL fence"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_interpretation_not_null",
+      "definition": "NOT NULL interpretation"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_ordering_not_null",
+      "definition": "NOT NULL ordering"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_progress_not_null",
+      "definition": "NOT NULL progress"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_revision_not_null",
+      "definition": "NOT NULL revision"
+    },
+    {
+      "relation": "analysis",
+      "conname": "analysis_status_not_null",
+      "definition": "NOT NULL status"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_dive_not_null",
+      "definition": "NOT NULL dive"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_dive_version_fkey",
+      "definition": "FOREIGN KEY (dive, version) REFERENCES decision(dive, version)"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_dive_version_interpretation_kind_key",
+      "definition": "UNIQUE (dive, version, interpretation, kind)"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_interpretation_not_null",
+      "definition": "NOT NULL interpretation"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_kind_not_null",
+      "definition": "NOT NULL kind"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_pkey",
+      "definition": "PRIMARY KEY (uid)"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_summary_not_null",
+      "definition": "NOT NULL summary"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_uid_not_null",
+      "definition": "NOT NULL uid"
+    },
+    {
+      "relation": "bulletin",
+      "conname": "bulletin_version_not_null",
+      "definition": "NOT NULL version"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_author_check",
+      "definition": "CHECK ((author = 'keeper'::text))"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_author_not_null",
+      "definition": "NOT NULL author"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_check",
+      "definition": "CHECK (((first >= 1) AND (ending > first) AND (ending <= 4) AND (jsonb_array_length(tiles) = (ending - first))))"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_ending_not_null",
+      "definition": "NOT NULL ending"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_first_not_null",
+      "definition": "NOT NULL first"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_pkey",
+      "definition": "PRIMARY KEY (revision, seq)"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_reason_check",
+      "definition": "CHECK ((length(TRIM(BOTH FROM reason)) > 0))"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_reason_not_null",
+      "definition": "NOT NULL reason"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_revision_not_null",
+      "definition": "NOT NULL revision"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_seq_check",
+      "definition": "CHECK ((seq > 0))"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_seq_not_null",
+      "definition": "NOT NULL seq"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_tiles_not_null",
+      "definition": "NOT NULL tiles"
+    },
+    {
+      "relation": "correction",
+      "conname": "correction_world_not_null",
+      "definition": "NOT NULL world"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_actor_not_null",
+      "definition": "NOT NULL actor"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_at_not_null",
+      "definition": "NOT NULL at"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_command_not_null",
+      "definition": "NOT NULL command"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_dive_fkey",
+      "definition": "FOREIGN KEY (dive) REFERENCES dive(id)"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_dive_key_key",
+      "definition": "UNIQUE (dive, key)"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_dive_not_null",
+      "definition": "NOT NULL dive"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_dive_version_key",
+      "definition": "UNIQUE (dive, version)"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_key_not_null",
+      "definition": "NOT NULL key"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_pkey",
+      "definition": "PRIMARY KEY (seq)"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_seq_not_null",
+      "definition": "NOT NULL seq"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_snapshot_not_null",
+      "definition": "NOT NULL snapshot"
+    },
+    {
+      "relation": "decision",
+      "conname": "decision_version_not_null",
+      "definition": "NOT NULL version"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_attempts_not_null",
+      "definition": "NOT NULL attempts"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_context_not_null",
+      "definition": "NOT NULL context"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_dive_not_null",
+      "definition": "NOT NULL dive"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_dive_version_fkey",
+      "definition": "FOREIGN KEY (dive, version) REFERENCES decision(dive, version)"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_dive_version_interpretation_kind_key",
+      "definition": "UNIQUE (dive, version, interpretation, kind)"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_interpretation_not_null",
+      "definition": "NOT NULL interpretation"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_kind_not_null",
+      "definition": "NOT NULL kind"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_pkey",
+      "definition": "PRIMARY KEY (uid)"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_quarantine_not_null",
+      "definition": "NOT NULL quarantine"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_sent_not_null",
+      "definition": "NOT NULL sent"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_uid_not_null",
+      "definition": "NOT NULL uid"
+    },
+    {
+      "relation": "dispatch",
+      "conname": "dispatch_version_not_null",
+      "definition": "NOT NULL version"
+    },
+    {
+      "relation": "dive",
+      "conname": "dive_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "relation": "dive",
+      "conname": "dive_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "relation": "dive",
+      "conname": "dive_state_not_null",
+      "definition": "NOT NULL state"
+    },
+    {
+      "relation": "margin_note",
+      "conname": "margin_note_actor_not_null",
+      "definition": "NOT NULL actor"
+    },
+    {
+      "relation": "margin_note",
+      "conname": "margin_note_dive_not_null",
+      "definition": "NOT NULL dive"
+    },
+    {
+      "relation": "margin_note",
+      "conname": "margin_note_payload_not_null",
+      "definition": "NOT NULL payload"
+    },
+    {
+      "relation": "margin_note",
+      "conname": "margin_note_pkey",
+      "definition": "PRIMARY KEY (uid)"
+    },
+    {
+      "relation": "margin_note",
+      "conname": "margin_note_uid_not_null",
+      "definition": "NOT NULL uid"
+    },
+    {
+      "relation": "migrations",
+      "conname": "migrations_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "relation": "migrations",
+      "conname": "migrations_name_not_null",
+      "definition": "NOT NULL name"
+    },
+    {
+      "relation": "migrations",
+      "conname": "migrations_timestamp_not_null",
+      "definition": "NOT NULL \"timestamp\""
+    },
+    {
+      "relation": "poison",
+      "conname": "poison_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "relation": "poison",
+      "conname": "poison_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "relation": "poison",
+      "conname": "poison_reason_not_null",
+      "definition": "NOT NULL reason"
+    },
+    {
+      "relation": "decision",
+      "conname": "positive_version",
+      "definition": "CHECK ((version > 0))"
+    },
+    {
+      "relation": "sessions",
+      "conname": "sessions_actor_not_null",
+      "definition": "NOT NULL actor"
+    },
+    {
+      "relation": "sessions",
+      "conname": "sessions_expires_not_null",
+      "definition": "NOT NULL expires"
+    },
+    {
+      "relation": "sessions",
+      "conname": "sessions_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "relation": "sessions",
+      "conname": "sessions_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "relation": "sessions",
+      "conname": "sessions_revoked_not_null",
+      "definition": "NOT NULL revoked"
+    },
+    {
+      "relation": "decision",
+      "conname": "valid_actor",
+      "definition": "CHECK (((actor)::text = ANY ((ARRAY['keeper'::character varying, 'iris'::character varying, 'echo'::character varying])::text[])))"
+    },
+    {
+      "relation": "dive",
+      "conname": "valid_identity",
+      "definition": "CHECK (((id)::text ~ '^[a-z0-9-]{1,40}$'::text))"
+    }
+  ],
+  "indexes": [
+    {
+      "indexname": "PK_8c82d7f526340ab734260ea46be",
+      "indexdef": "CREATE UNIQUE INDEX \"PK_8c82d7f526340ab734260ea46be\" ON public.migrations USING btree (id)"
+    },
+    {
+      "indexname": "analysis_pkey",
+      "indexdef": "CREATE UNIQUE INDEX analysis_pkey ON public.analysis USING btree (id)"
+    },
+    {
+      "indexname": "bulletin_dive_version_interpretation_kind_key",
+      "indexdef": "CREATE UNIQUE INDEX bulletin_dive_version_interpretation_kind_key ON public.bulletin USING btree (dive, version, interpretation, kind)"
+    },
+    {
+      "indexname": "bulletin_pkey",
+      "indexdef": "CREATE UNIQUE INDEX bulletin_pkey ON public.bulletin USING btree (uid)"
+    },
+    {
+      "indexname": "correction_pkey",
+      "indexdef": "CREATE UNIQUE INDEX correction_pkey ON public.correction USING btree (revision, seq)"
+    },
+    {
+      "indexname": "decision_dive_key_key",
+      "indexdef": "CREATE UNIQUE INDEX decision_dive_key_key ON public.decision USING btree (dive, key)"
+    },
+    {
+      "indexname": "decision_dive_version_key",
+      "indexdef": "CREATE UNIQUE INDEX decision_dive_version_key ON public.decision USING btree (dive, version)"
+    },
+    {
+      "indexname": "decision_history",
+      "indexdef": "CREATE INDEX decision_history ON public.decision USING btree (dive, version DESC) INCLUDE (actor, at)"
+    },
+    {
+      "indexname": "decision_pkey",
+      "indexdef": "CREATE UNIQUE INDEX decision_pkey ON public.decision USING btree (seq)"
+    },
+    {
+      "indexname": "dispatch_dive_version_interpretation_kind_key",
+      "indexdef": "CREATE UNIQUE INDEX dispatch_dive_version_interpretation_kind_key ON public.dispatch USING btree (dive, version, interpretation, kind)"
+    },
+    {
+      "indexname": "dispatch_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dispatch_pkey ON public.dispatch USING btree (uid)"
+    },
+    {
+      "indexname": "dive_pkey",
+      "indexdef": "CREATE UNIQUE INDEX dive_pkey ON public.dive USING btree (id)"
+    },
+    {
+      "indexname": "margin_note_pkey",
+      "indexdef": "CREATE UNIQUE INDEX margin_note_pkey ON public.margin_note USING btree (uid)"
+    },
+    {
+      "indexname": "poison_pkey",
+      "indexdef": "CREATE UNIQUE INDEX poison_pkey ON public.poison USING btree (id)"
+    },
+    {
+      "indexname": "relay_queue",
+      "indexdef": "CREATE INDEX relay_queue ON public.dispatch USING btree (created) WHERE (NOT sent)"
+    },
+    {
+      "indexname": "seat_beat",
+      "indexdef": "CREATE UNIQUE INDEX seat_beat ON public.decision USING btree (dive, actor, (((((snapshot)::jsonb ->> 'version'::text))::integer / 2))) WHERE (((command)::jsonb ->> 'action'::text) = 'choose'::text)"
+    },
+    {
+      "indexname": "sessions_pkey",
+      "indexdef": "CREATE UNIQUE INDEX sessions_pkey ON public.sessions USING btree (id)"
+    }
+  ],
+  "opens": [
+    201,
+    409
+  ],
+  "seals": [
+    201,
+    409
+  ],
+  "waiting": [
+    {
+      "locktype": "advisory",
+      "granted": false
+    }
+  ],
+  "finalRace": [
+    201,
+    201,
+    201
+  ],
+  "published": {
+    "phase": "Published",
+    "version": 8,
+    "world": "D",
+    "channel": "silent",
+    "trace": [
+      {
+        "iris": 0,
+        "echo": 0
+      },
+      {
+        "iris": 0,
+        "echo": 0
+      },
+      {
+        "echo": 0,
+        "iris": 0
+      }
+    ],
+    "pending": {},
+    "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+    "kind": "rehearsal",
+    "title": "Lantern Canal",
+    "result": {
+      "total": 3,
+      "eligible": 3,
+      "broken": false,
+      "fracture": null,
+      "log": [
+        {
+          "beat": 1,
+          "signals": [
+            "0",
+            "0"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 1,
+          "total": 1,
+          "broken": false,
+          "fracture": null
+        },
+        {
+          "beat": 2,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 2,
+          "total": 3,
+          "broken": false,
+          "fracture": null
+        },
+        {
+          "beat": 3,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 3,
+          "broken": false,
+          "fracture": null
+        }
+      ]
+    },
+    "review": {
+      "histories": [
+        [
+          {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_",
+            "seat": "iris",
+            "choice": 0
+          },
+          {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "echo/0//_",
+            "seat": "echo",
+            "choice": 0
+          }
+        ],
+        [
+          {
+            "prefix": "01",
+            "own": "0",
+            "message": "_",
+            "key": "iris/01/0/_",
+            "seat": "iris",
+            "choice": 0
+          },
+          {
+            "prefix": "01",
+            "own": "0",
+            "message": "_",
+            "key": "echo/01/0/_",
+            "seat": "echo",
+            "choice": 0
+          }
+        ],
+        [
+          {
+            "prefix": "011",
+            "own": "00",
+            "message": "_",
+            "key": "iris/011/00/_",
+            "seat": "iris",
+            "choice": 0
+          },
+          {
+            "prefix": "011",
+            "own": "00",
+            "message": "_",
+            "key": "echo/011/00/_",
+            "seat": "echo",
+            "choice": 0
+          }
+        ]
+      ],
+      "verified": true
+    }
+  },
+  "journal": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "key": "keeper:start",
+      "args": {
+        "key": "start",
+        "kind": "rehearsal",
+        "world": "D",
+        "action": "open",
+        "channel": "silent",
+        "version": 0,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3"
+      },
+      "receipt": {
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "title": "Lantern Canal",
+        "trace": [],
+        "world": "D",
+        "result": {
+          "log": [],
+          "total": 0,
+          "broken": false,
+          "eligible": null,
+          "fracture": null
+        },
+        "channel": "silent",
+        "pending": {},
+        "version": 1,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3"
+      }
+    },
+    {
+      "version": 2,
+      "actor": "iris",
+      "key": "iris:iris-0",
+      "args": {
+        "bit": 0,
+        "key": "iris-0",
+        "beat": 1,
+        "seat": "iris",
+        "action": "choose",
+        "version": 1
+      },
+      "receipt": {
+        "beat": 1,
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "iris/0//_",
+          "own": "",
+          "prefix": "0",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 2,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": true,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 3,
+      "actor": "echo",
+      "key": "echo:echo1",
+      "args": {
+        "bit": 0,
+        "key": "echo1",
+        "beat": 1,
+        "seat": "echo",
+        "action": "choose",
+        "version": 1
+      },
+      "receipt": {
+        "beat": 2,
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "echo/01/0/_",
+          "own": "0",
+          "prefix": "01",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 3,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": false,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 4,
+      "actor": "iris",
+      "key": "iris:iris2",
+      "args": {
+        "bit": 0,
+        "key": "iris2",
+        "beat": 2,
+        "seat": "iris",
+        "action": "choose",
+        "version": 3
+      },
+      "receipt": {
+        "beat": 2,
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "iris/01/0/_",
+          "own": "0",
+          "prefix": "01",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 4,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": true,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 5,
+      "actor": "echo",
+      "key": "echo:echo2",
+      "args": {
+        "bit": 0,
+        "key": "echo2",
+        "beat": 2,
+        "seat": "echo",
+        "action": "choose",
+        "version": 3
+      },
+      "receipt": {
+        "beat": 3,
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "echo/011/00/_",
+          "own": "00",
+          "prefix": "011",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 5,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": false,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 6,
+      "actor": "echo",
+      "key": "echo:echo3",
+      "args": {
+        "bit": 0,
+        "key": "echo3",
+        "beat": 3,
+        "seat": "echo",
+        "action": "choose",
+        "version": 5
+      },
+      "receipt": {
+        "beat": 3,
+        "kind": "rehearsal",
+        "phase": "Dreaming",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "echo/011/00/_",
+          "own": "00",
+          "prefix": "011",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 6,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": true,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 7,
+      "actor": "iris",
+      "key": "iris:iris3",
+      "args": {
+        "bit": 0,
+        "key": "iris3",
+        "beat": 3,
+        "seat": "iris",
+        "action": "choose",
+        "version": 5
+      },
+      "receipt": {
+        "beat": 4,
+        "kind": "rehearsal",
+        "phase": "Awake",
+        "table": null,
+        "title": "Lantern Canal",
+        "signal": {
+          "key": "iris/011/000/_",
+          "own": "000",
+          "prefix": "011",
+          "message": "_"
+        },
+        "channel": "silent",
+        "version": 7,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "submitted": false,
+        "prescribed": null
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "key": "keeper:publish",
+      "args": {
+        "key": "publish",
+        "action": "publish",
+        "version": 7
+      },
+      "receipt": {
+        "kind": "rehearsal",
+        "phase": "Published",
+        "title": "Lantern Canal",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "world": "D",
+        "result": {
+          "log": [
+            {
+              "beat": 1,
+              "pair": "00",
+              "tile": "+",
+              "index": 0,
+              "total": 1,
+              "broken": false,
+              "points": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "pair": "00",
+              "tile": "+",
+              "index": 0,
+              "total": 3,
+              "broken": false,
+              "points": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "pair": "00",
+              "tile": "-",
+              "index": 0,
+              "total": 3,
+              "broken": false,
+              "points": 0,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "fracture": null
+            }
+          ],
+          "total": 3,
+          "broken": false,
+          "eligible": 3,
+          "fracture": null
+        },
+        "review": {
+          "verified": true,
+          "histories": [
+            [
+              {
+                "key": "iris/0//_",
+                "own": "",
+                "seat": "iris",
+                "choice": 0,
+                "prefix": "0",
+                "message": "_"
+              },
+              {
+                "key": "echo/0//_",
+                "own": "",
+                "seat": "echo",
+                "choice": 0,
+                "prefix": "0",
+                "message": "_"
+              }
+            ],
+            [
+              {
+                "key": "iris/01/0/_",
+                "own": "0",
+                "seat": "iris",
+                "choice": 0,
+                "prefix": "01",
+                "message": "_"
+              },
+              {
+                "key": "echo/01/0/_",
+                "own": "0",
+                "seat": "echo",
+                "choice": 0,
+                "prefix": "01",
+                "message": "_"
+              }
+            ],
+            [
+              {
+                "key": "iris/011/00/_",
+                "own": "00",
+                "seat": "iris",
+                "choice": 0,
+                "prefix": "011",
+                "message": "_"
+              },
+              {
+                "key": "echo/011/00/_",
+                "own": "00",
+                "seat": "echo",
+                "choice": 0,
+                "prefix": "011",
+                "message": "_"
+              }
+            ]
+          ]
+        },
+        "channel": "silent",
+        "pending": {},
+        "version": 8,
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3"
+      }
+    }
+  ],
+  "rowWait": [
+    {
+      "wait_event_type": "Lock",
+      "wait_event": "transactionid"
+    }
+  ],
+  "appeal": [
+    {
+      "id": "audit",
+      "sequence": 1,
+      "world": "D",
+      "eligible": null,
+      "frames": [
+        {
+          "beat": 1,
+          "signals": [
+            "0",
+            "0"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 0,
+          "broken": false,
+          "fracture": null,
+          "effectiveTile": "----",
+          "origin": {
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+            "seq": 1,
+            "world": "D",
+            "first": 1,
+            "ending": 3,
+            "tiles": [
+              "----",
+              "----"
+            ],
+            "author": "keeper",
+            "reason": "Synthetic audit"
+          }
+        },
+        {
+          "beat": 2,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 0,
+          "broken": true,
+          "fracture": "Beat 2: consecutive misses",
+          "effectiveTile": "----",
+          "origin": {
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+            "seq": 1,
+            "world": "D",
+            "first": 1,
+            "ending": 3,
+            "tiles": [
+              "----",
+              "----"
+            ],
+            "author": "keeper",
+            "reason": "Synthetic audit"
+          }
+        },
+        {
+          "beat": 3,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 0,
+          "broken": true,
+          "fracture": "Beat 2: consecutive misses",
+          "effectiveTile": "-++-",
+          "origin": {
+            "seq": 0,
+            "first": 3,
+            "ending": 4,
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "sequence": 2,
+      "world": "D",
+      "eligible": 8,
+      "frames": [
+        {
+          "beat": 1,
+          "signals": [
+            "0",
+            "0"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "-",
+          "points": 0,
+          "total": 0,
+          "broken": false,
+          "fracture": null,
+          "effectiveTile": "----",
+          "origin": {
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+            "seq": 1,
+            "world": "D",
+            "first": 1,
+            "ending": 3,
+            "tiles": [
+              "----",
+              "----"
+            ],
+            "author": "keeper",
+            "reason": "Synthetic audit"
+          }
+        },
+        {
+          "beat": 2,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 2,
+          "total": 2,
+          "broken": false,
+          "fracture": null,
+          "effectiveTile": "++++",
+          "origin": {
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+            "seq": 2,
+            "world": "D",
+            "first": 2,
+            "ending": 4,
+            "tiles": [
+              "++++",
+              "++++"
+            ],
+            "author": "keeper",
+            "reason": "Synthetic audit"
+          }
+        },
+        {
+          "beat": 3,
+          "signals": [
+            "1",
+            "1"
+          ],
+          "pair": "00",
+          "index": 0,
+          "tile": "+",
+          "points": 6,
+          "total": 8,
+          "broken": false,
+          "fracture": null,
+          "effectiveTile": "++++",
+          "origin": {
+            "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+            "seq": 2,
+            "world": "D",
+            "first": 2,
+            "ending": 4,
+            "tiles": [
+              "++++",
+              "++++"
+            ],
+            "author": "keeper",
+            "reason": "Synthetic audit"
+          }
+        }
+      ]
+    }
+  ],
+  "serverStarts": [
+    "2027-01-01T10:56:07.977Z",
+    "2027-01-01T10:56:12.663Z"
+  ],
+  "effects": [
+    {
+      "interpretation": 0,
+      "n": 8
+    },
+    {
+      "interpretation": 1,
+      "n": 8
+    },
+    {
+      "interpretation": 2,
+      "n": 8
+    }
+  ]
+}
