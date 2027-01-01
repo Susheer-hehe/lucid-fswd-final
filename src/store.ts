@@ -1,4 +1,4 @@
-﻿import { Performance1800000000000 } from "./migration";
+import { Performance1800000000000 } from "./migration";
 import { carrier, traced } from "./trace";
 import { Histogram } from "prom-client";
 import { project } from "./dive";
@@ -45,6 +45,8 @@ export class Decision {
   @Column("simple-json", { nullable: true }) receipt?: object;
 }
 const url = process.env.DATABASE_URL;
+if (process.env.REQUIRE_POSTGRES === "1" && !url)
+  throw new Error("PostgreSQL configuration required");
 const common = {
   entities: [Dive, Decision, MarginNote, Dispatch, Bulletin],
   synchronize: !url,

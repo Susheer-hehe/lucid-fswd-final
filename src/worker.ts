@@ -1,4 +1,5 @@
-﻿import "reflect-metadata";
+import { writeFileSync } from "node:fs";
+import "reflect-metadata";
 import { createClient } from "redis";
 import { db, Decision, init, cache } from "./store";
 import { Dispatch, Bulletin } from "./mail";
@@ -89,6 +90,7 @@ async function run() {
     process.exit(0);
   }
   await client.connect();
+  let lastPulse = 0;
   for (;;)
     try {
       try {
@@ -116,6 +118,10 @@ async function run() {
         for (const msg of batch.messages) await consume(msg);
       const job = await claim(name);
       if (job) await advance(job);
+      if (Date.now() - lastPulse > 2000) {
+        writeFileSync("/tmp/loom-ready", "ready");
+        lastPulse = Date.now();
+      }
     } catch (e) {
       console.error("Worker retry", e instanceof Error ? e.name : "failure");
       await delay(300);

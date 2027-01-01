@@ -1,0 +1,29 @@
+﻿name: Docker proof
+on:
+  push:
+    paths: ['.github/workflows/docker-proof.yml', 'scripts/docker-proof.cjs', 'compose.yaml', 'Dockerfile', 'ops/nginx.conf']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deployment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start isolated stack
+        run: |
+          node scripts/setup.cjs
+          docker compose config --quiet
+          docker compose pull --ignore-buildable db cache edge prometheus grafana &
+          pull=$!
+          docker build -t lucid:local .
+          wait "$pull"
+          docker compose up --no-build --wait -d --wait-timeout 120
+          docker compose ps --format '{{.Service}} {{.Health}}'
+      - name: Verify database, SSE, workers and failover
+        run: BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/docker-proof.cjs
+      - if: always()
+        run: |
+          docker compose ps -a --format '{{.Service}} {{.Status}}'
+          docker compose down --volumes
