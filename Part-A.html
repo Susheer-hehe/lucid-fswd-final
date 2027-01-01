@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><title>Lucid · Part A</title>
+<style>
+@page{size:A4;margin:15mm 17mm}body{font:13.5px/1.39 "Segoe UI",sans-serif;color:#192944;margin:auto;max-width:680px}
+section+section{break-before:page}header{border-bottom:2px solid #148077;padding:8px 0;color:#146761;letter-spacing:2px;font-weight:700}
+h1{font:36px Georgia;margin:22px 0 12px}h2{font:22px Georgia;color:#146761;margin:20px 0 6px}p{margin:7px 0}table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}th,td{padding:6px;text-align:left;border-bottom:1px solid #cad6df}th{background:#192944;color:white}code,pre{font:13px/1.55 Consolas;color:#154863}pre,aside{background:#e9f5f2;padding:12px}aside{border-left:4px solid #16857d}b{color:#124c54}</style>
+<section><header>LUCID &nbsp; / &nbsp; PART A &nbsp; &nbsp; 01 &nbsp; &nbsp; THE MEMORY THEATRE</header>
+<h1>Which line should the city use?</h1>
+<aside><b>Choose Iris for both atlases.</b> Echo guarantees the same value. Iris wins the specified tie-break. If the council can sink one more line, either direction falls back to the silent guarantee. Silence then wins the tie.</aside>
+<table><tr><th>Atlas / sender<th>Safe vectors<th>Pure floor<th>Lottery<th>Gain<th>One worst case
+<tr><td>Lantern · silent<td>32<td>3<td>15/2<td>0<td>A clear
+<tr><td>Lantern · Iris<td>60<td>9<td>9<td>3/2<td>A clear
+<tr><td>Lantern · Echo<td>60<td>9<td>9<td>3/2<td>A clear
+<tr><td>Lantern · Iris + loss<td>280<td>3<td>15/2<td>0<td>A lost
+<tr><td>Lantern · Echo + loss<td>280<td>3<td>15/2<td>0<td>A lost
+<tr><td>Tidal · silent<td>174<td>5<td>25/3<td>0<td>K clear
+<tr><td>Tidal · Iris<td>364<td>7<td>17/2<td>1/6<td>L lost
+<tr><td>Tidal · Echo<td>364<td>7<td>17/2<td>1/6<td>L lost
+<tr><td>Tidal · Iris + loss<td>1,568<td>5<td>25/3<td>0<td>K lost
+<tr><td>Tidal · Echo + loss<td>1,054<td>5<td>25/3<td>0<td>K lost
+</table>
+<h2>The keeper’s advantage</h2>
+<p>Trying all 4<sup>H</sup> paired paths in each world gives 9 in every Lantern world and 10 in every Tidal world. All have an intact path. In the chosen silent Lantern plan, Echo needs 0 in B and 1 in D at <code>echo/011/00/_</code>. On Tidal, K and M need opposite bits at <code>echo/10/0/_</code>. A guide cannot follow both instructions at one history. Other keeper paths may work with communication.</p>
+<h2>How to read the guarantees</h2>
+<p>On silent Lantern the pure winner scores (9, 9, 9, 3). Four equal tickets rotate the 3 among residents. Each receives (27 + 3)/4 = 15/2. Uniform resident weights give every safe policy an average of at most 15/2.</p>
+<p>On Tidal with Iris sending, two equal tickets exchange the 7 between L and R. Both expect 17/2. The remaining residents get 10. Another optimal pair is (8,7,8,10,10,10,10) and (10,10,10,10,10,10,7), in K,L,M,N,P,Q,R order. It lowers K and M to 9 while preserving the floor. Both vectors have witnesses in <code>evidence/tidal/iris.json</code>.</p>
+<p>All comparisons use cross-products of integers. For instance 17/2 − 25/3 = (51 − 50)/6. Rounding never decides a tie.</p></section>
+<section><header>LUCID &nbsp; / &nbsp; PART A &nbsp; &nbsp; 02 &nbsp; &nbsp; PROJECTION ROOM</header>
+<h1>What the guides can know</h1>
+<p>A memory is a world with an <code>id</code> and <code>place</code>. Each beat reveals one more character of <code>iris</code> (shade/light) and <code>echo</code> (quiet/sound). Hold is 0 and release is 1. In <code>tiles</code>, pairs 00, 01, 10, 11 address positions 0, 1, 2, 3. A plus adds the beat’s <code>weights</code> entry and clears a miss. A minus misses. X or two successive misses permanently fracture the run. Later points are diagnostic only.</p>
+<p>After beat <code>sendAfter</code>, the receiving seat remembers the sender’s actual choice on a clear <code>link</code> or ? on a lost link. All other histories use _. The sender receives no acknowledgement.</p>
+<h2>First rehearsal · weights 2 and 5</h2>
+<table><tr><th>Record<th>Beat 1 · +--+<th>Beat 2<th>Final
+<tr><td>A · original<td>10 → index 2 → − · 0<td>-++X · 01 → 1 → + · 5<td>0 + 5 = 5
+<tr><td>A · Iris changes<td>10 → index 2 → − · 0<td>-++X · 11 → 3 → X · 0<td>Fracture
+<tr><td>B · same actions<td>10 → index 2 → − · 0<td>--+X · 01 → 1 → − · 0<td>Two misses
+</table>
+<p>Between original A and B only the selected outcome at beat 2 changes in the tiles. In both silent records Iris sees 0 then 01 with prior choice 1. Echo sees 1 then 10 with prior choice 0. Neither desk can tell them apart until publication. The keeper knows the world at opening and sees the differing outcome on beat 2. See <code>data/rehearsal.json</code> and <code>evidence/rehearsal.json</code>.</p>
+<h2>One choice per vertex</h2>
+<p>In <code>data/vertex.json</code> both Iris streams are 01. Echo sees 10 in A and 00 in B. The keeper’s maximum paths require opposite initial Iris choices, even though Iris sees the same key. The two transcripts are in <code>evidence/vertex.json</code>.</p>
+<pre>Beat 1   iris/0//_  ── A {00,10} ──  echo/1//_
+                    └─ B {00,10} ──  echo/0//_
+
+After 00 in both worlds
+Beat 2   iris/01/0/_ ── A {00} ────  echo/10/0/_
+                     └─ B {00} ────  echo/00/0/_</pre>
+<p>Pair 10 is immediately intact on both edges. In A it misses, then the only non-X entry is another miss. Fixing Iris to 1 leaves the smallest obstruction {A}. Pair 00 followed by 00 instead finishes with (2,5). Equal keys share one bit because a deterministic guide has no further evidence. The exported maps keep one edge per case, including parallel edges.</p>
+<p>For disputes the solver fixes the supplied prefix, tries a full continuation, then checks subsets in increasing size and identifier order. The first failure is minimal with the required tie-break.</p></section>
+<section><header>LUCID &nbsp; / &nbsp; PART A &nbsp; &nbsp; 03 &nbsp; &nbsp; EVIDENCE AND REPRODUCTION</header>
+<h1>Checking the guarantee</h1>
+<h2>Complete local search</h2>
+<p>At each beat the solver branches on both bits for each reachable seat/prefix/own choices/message key. A fractured prefix cannot recover. At a fixed parent, identical miss patterns and delivered symbols give identical points and future information partitions. Different own bits simply rename descendants. The first differing key precedes its descendants in ASCII order, so the earliest assignment wins that tie. This reduction is disabled for fixed prefixes. At the end, each ordered vector keeps its earliest table. Ranking uses floor, sum, then table.</p>
+<p>The independent checker enumerates bit masks on signal prefixes and received symbols. Within a fixed policy these determine earlier own choices by induction from beat one. States with equal scores, misses and delivered symbols have the same remaining possibilities. The checker rebuilds the full vector set, replays witnesses and verifies both bounds using integer arithmetic.</p>
+<h2>Paying for a single shared draw</h2>
+<p>The solver adds 1 to every score and maximises the sum of nonnegative case weights subject to each shifted policy average being at most 1 before normalisation. An exact simplex solves a subset of rows. The most violated row is added until none remains. Normalising primal and dual weights gives the council and guide distributions. The reciprocal optimum minus 1 restores the original scale.</p>
+<p>A resident at the minimum gets at most the council’s weighted average. Mixing policies cannot beat the largest such average among all safe policies. The checker confirms every expectation meets the floor and every weighted policy average is bounded by it. Each supported policy reaches equality. Under extra loss, each originally clear world gets its own lost alternative. Loss elsewhere leaves that world unchanged.</p>
+<p>After the world is fixed, draw one ticket before either cue and use both halves of that table throughout. On Lantern, two constant policies playing 00 or 11 are both intact. With equal independent seat draws the opening pair is 01 or 10 half the time. Both fracture on +XX+. A shared draw avoids that risk.</p>
+<h2>Reproduce from the project root</h2>
+<pre>npm ci
+npm run build
+npm test
+npm run part-a
+npm run verify -- data/lantern.json evidence/lantern/altered.json
+npm run part-a -- data/vertex.json</pre>
+<p>The altered claim of 999 fails first at “Lower bound fails in A/clear”. Each overview contains the keeper paths, checker output and measured search counts, milliseconds and process peak RSS in KiB. Per-mode files contain case order, witnesses, exact ticket shares, expectations, tight cases and upper averages in witness order. The revision is SHA-256 of the original bytes. Canonical JSON sorts keys and world IDs.</p>
+<p>Use <code>npm start</code> and open Memory Theatre as keeper for uploads. The search is exhaustive and may be expensive on highly branching custom atlases. Seed 301 and an impossible variant are included. See README.md for generator and shared draw commands.</p></section>

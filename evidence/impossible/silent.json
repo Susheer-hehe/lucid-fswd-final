@@ -1,0 +1,29 @@
+{
+  "revision": "9d5b59c2360e3634856716f99375c93762afe629a33ed95e1013639d24bea603",
+  "mode": "silent",
+  "underwater": false,
+  "cases": [
+    "A/clear",
+    "B/lost",
+    "C/clear"
+  ],
+  "stats": {
+    "explored": 7,
+    "equivalent": 0,
+    "fractures": 4,
+    "complete": 0,
+    "count": 0,
+    "ms": 0.4793000000000234,
+    "peakRSSKiB": 58144
+  },
+  "pure": null,
+  "certificate": null,
+  "status": "No safe policy",
+  "dispute": {
+    "prefix": {},
+    "obstruction": [
+      "C"
+    ]
+  },
+  "witnesses": []
+}

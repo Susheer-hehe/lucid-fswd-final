@@ -1,0 +1,43 @@
+{
+  "title": "Seed 301",
+  "weights": [
+    2,
+    5
+  ],
+  "sendAfter": 1,
+  "worlds": [
+    {
+      "id": "A",
+      "place": "Pier A",
+      "iris": "01",
+      "echo": "11",
+      "link": "clear",
+      "tiles": [
+        "+X-+",
+        "+--+"
+      ]
+    },
+    {
+      "id": "B",
+      "place": "Pier B",
+      "iris": "01",
+      "echo": "11",
+      "link": "lost",
+      "tiles": [
+        "+--+",
+        "+--+"
+      ]
+    },
+    {
+      "id": "C",
+      "place": "Pier C",
+      "iris": "00",
+      "echo": "11",
+      "link": "clear",
+      "tiles": [
+        "XXXX",
+        "+--+"
+      ]
+    }
+  ]
+}

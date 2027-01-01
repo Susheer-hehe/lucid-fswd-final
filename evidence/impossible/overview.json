@@ -1,0 +1,226 @@
+{
+  "revision": "9d5b59c2360e3634856716f99375c93762afe629a33ed95e1013639d24bea603",
+  "keeper": {
+    "paths": [
+      {
+        "world": "A",
+        "max": 7,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "B",
+        "max": 7,
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "replay": [
+          {
+            "beat": 1,
+            "signals": [
+              "0",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 2,
+            "total": 2,
+            "broken": false,
+            "fracture": null
+          },
+          {
+            "beat": 2,
+            "signals": [
+              "1",
+              "1"
+            ],
+            "pair": "00",
+            "index": 0,
+            "tile": "+",
+            "points": 5,
+            "total": 7,
+            "broken": false,
+            "fracture": null
+          }
+        ]
+      },
+      {
+        "world": "C",
+        "max": null,
+        "trace": [],
+        "replay": []
+      }
+    ],
+    "impossible": [
+      "C"
+    ],
+    "conflicts": [
+      {
+        "mode": "silent",
+        "implementable": false
+      },
+      {
+        "mode": "iris",
+        "implementable": false
+      },
+      {
+        "mode": "echo",
+        "implementable": false
+      }
+    ],
+    "floor": null
+  },
+  "summary": [
+    {
+      "mode": "silent",
+      "underwater": false,
+      "count": 0,
+      "pure": null,
+      "value": null,
+      "gain": null
+    },
+    {
+      "mode": "iris",
+      "underwater": false,
+      "count": 0,
+      "pure": null,
+      "value": null,
+      "gain": null
+    },
+    {
+      "mode": "echo",
+      "underwater": false,
+      "count": 0,
+      "pure": null,
+      "value": null,
+      "gain": null
+    },
+    {
+      "mode": "iris",
+      "underwater": true,
+      "count": 0,
+      "pure": null,
+      "value": null,
+      "gain": null
+    },
+    {
+      "mode": "echo",
+      "underwater": true,
+      "count": 0,
+      "pure": null,
+      "value": null,
+      "gain": null
+    }
+  ],
+  "recommended": null,
+  "checks": [
+    "ACCEPT silent false 0 No safe policy",
+    "ACCEPT iris false 0 No safe policy",
+    "ACCEPT echo false 0 No safe policy",
+    "ACCEPT iris true 0 No safe policy",
+    "ACCEPT echo true 0 No safe policy"
+  ],
+  "metrics": [
+    {
+      "mode": "silent",
+      "underwater": false,
+      "explored": 7,
+      "equivalent": 0,
+      "fractures": 4,
+      "complete": 0,
+      "count": 0,
+      "ms": 0.4793000000000234,
+      "peakRSSKiB": 58144
+    },
+    {
+      "mode": "iris",
+      "underwater": false,
+      "explored": 7,
+      "equivalent": 0,
+      "fractures": 4,
+      "complete": 0,
+      "count": 0,
+      "ms": 0.023300000000006094,
+      "peakRSSKiB": 58156
+    },
+    {
+      "mode": "echo",
+      "underwater": false,
+      "explored": 7,
+      "equivalent": 0,
+      "fractures": 4,
+      "complete": 0,
+      "count": 0,
+      "ms": 0.01839999999998554,
+      "peakRSSKiB": 58156
+    },
+    {
+      "mode": "iris",
+      "underwater": true,
+      "explored": 7,
+      "equivalent": 0,
+      "fractures": 4,
+      "complete": 0,
+      "count": 0,
+      "ms": 0.017300000000034288,
+      "peakRSSKiB": 58160
+    },
+    {
+      "mode": "echo",
+      "underwater": true,
+      "explored": 7,
+      "equivalent": 0,
+      "fractures": 4,
+      "complete": 0,
+      "count": 0,
+      "ms": 0.01779999999996562,
+      "peakRSSKiB": 58160
+    }
+  ]
+}

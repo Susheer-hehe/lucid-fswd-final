@@ -1,0 +1,1 @@
+{"sendAfter":1,"title":"Seed 301","weights":[2,5],"worlds":[{"echo":"11","id":"A","iris":"01","link":"clear","place":"Pier A","tiles":["+X-+","+--+"]},{"echo":"11","id":"B","iris":"01","link":"lost","place":"Pier B","tiles":["+--+","+--+"]},{"echo":"11","id":"C","iris":"00","link":"clear","place":"Pier C","tiles":["XXXX","+--+"]}]}

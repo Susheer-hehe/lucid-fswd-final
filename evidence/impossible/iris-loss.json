@@ -1,0 +1,25 @@
+{
+  "revision": "9d5b59c2360e3634856716f99375c93762afe629a33ed95e1013639d24bea603",
+  "mode": "iris",
+  "underwater": true,
+  "cases": [
+    "A/clear",
+    "A/lost",
+    "B/lost",
+    "C/clear",
+    "C/lost"
+  ],
+  "stats": {
+    "explored": 7,
+    "equivalent": 0,
+    "fractures": 4,
+    "complete": 0,
+    "count": 0,
+    "ms": 0.017300000000034288,
+    "peakRSSKiB": 58160
+  },
+  "pure": null,
+  "certificate": null,
+  "status": "No safe policy",
+  "witnesses": []
+}

@@ -213,6 +213,145 @@
           }
         ]
       }
+    },
+    {
+      "name": "Evidence",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/dive/{{dive}}/evidence?sequence=0&beat=1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Correction",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/dive/{{dive}}/corrections",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"world\":\"D\",\"first\":1,\"ending\":3,\"tiles\":[\"----\",\"----\"],\"reason\":\"Appeal\"}"
+        }
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/dive/{{dive}}/jobs",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"sequence\":1,\"channel\":\"silent\"}"
+        }
+      }
+    },
+    {
+      "name": "Progress",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/dive/{{dive}}/jobs/{{job}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pause",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/dive/{{dive}}/jobs/{{job}}/pause",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      }
+    },
+    {
+      "name": "resume",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/dive/{{dive}}/jobs/{{job}}/resume",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      }
+    },
+    {
+      "name": "cancel",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/dive/{{dive}}/jobs/{{job}}/cancel",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      }
     }
   ],
   "variable": [

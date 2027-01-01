@@ -1,0 +1,37 @@
+﻿<!doctype html><meta charset="utf-8"><title>Lucid · The Performance</title>
+<style>@page{size:A4;margin:16mm 18mm}body{font:14px/1.45 "Segoe UI",sans-serif;color:#192944;margin:auto;max-width:680px}section+section{break-before:page}header{border-bottom:2px solid #148077;padding:8px 0;color:#146761;letter-spacing:2px;font-weight:700}h1{font:36px Georgia;margin:22px 0 12px}h2{font:22px Georgia;color:#146761;margin:16px 0 6px}p{margin:7px 0}table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13px}th,td{padding:6px;text-align:left;border-bottom:1px solid #cad6df}th{background:#192944;color:white}code{font:13px Consolas;color:#154863}aside{background:#e9f5f2;padding:12px;border-left:4px solid #16857d}</style>
+<section><header>LUCID &nbsp; / &nbsp; PART B &nbsp; &nbsp; 01 &nbsp; &nbsp; THE PERFORMANCE</header>
+<h1>Three seats, one journal</h1>
+<aside>The Canal rehearsal preserved 7 points and Tide preserved 10. Reversing the arrivals within every pair changed the intermediate seals and journal order. Each published performance remained identical.</aside>
+<h2>What each seat saw</h2>
+<p>The keeper binds the revision, world, channel and performance type at opening. Only the keeper sees the selected world, seals, resolved pairs and running score during play. Each guide uses a separate authenticated profile. Before publication a guide sees the public inputs, own history, submission state and, in official play, only that guide’s assigned rows and prescribed choice.</p>
+<table><tr><th>Journal<th>Transition<th>Canal · D · Iris sends<th>Tide · L · Echo sends
+<tr><td>0 → 1<td>Asleep → Dreaming<td>Both start with 0<td>Both start with 0
+<tr><td>2<td>Iris seals 0<td>No frame<td>No frame
+<tr><td>3<td>Resolve 00<td>1 point · no message<td>2 points · Iris sees ?
+<tr><td>4<td>Echo seals<td>0 · Iris view unchanged<td>1 · Iris view unchanged
+<tr><td>5<td>Resolve beat 2<td>10 · Echo receives 1<td>11 · Iris still sees ?
+<tr><td>6<td>Iris seals<td>0 · Echo view unchanged<td>1 · Echo view unchanged
+<tr><td>7<td>Awake<td>01 · total 7<td>10 · total 10
+<tr><td>8<td>Keeper publishes<td>Full record available<td>Full record available</table>
+<p>Canal’s receiver learns Iris released on beat two. Tide’s receiver learns the transmission failed and cannot read Echo’s choice from it. Neither sender gets a delivery acknowledgement. Previous private steps remain available separately from the public transcript.</p>
+<h2>The draw register</h2>
+<p>The service binds the world before sampling. It assigns each support row a zero-based half-open interval as wide as its ticket count. Live sampling masks random bytes to a fixed bit width and rejects out-of-range samples. Every ticket has equal probability. Test draws require an explicit server flag. Each official register includes the unique draw ID, allocation, chosen ticket, certificate and joint table.</p>
+<p>With test ticket 0, silent Canal D earned 3 against an expectation of 15/2. One of four tickets gives 3, so its probability is 1/4. Tide L with Iris sending earned 7 against 17/2, with probability 1/2. The guarantee protects the average over draws. The service adds the weights of all tickets yielding the observed score.</p>
+<p>The runner also made live draws for both atlases, checked the pinned distributions against independently verified Part A certificates, rejected wrong actions, recovered the committed draw after a retry and refused a second opening.</p></section>
+<section><header>LUCID &nbsp; / &nbsp; PART B &nbsp; &nbsp; 02 &nbsp; &nbsp; THE CURTAIN</header>
+<h1>Testing what stays private</h1>
+<p>Guide progress is 1 + twice the completed pair count + the guide’s own seal indicator. The first submission leaves the other guide’s number unchanged. Commands use a stable beat. Private stream events with duplicate progress are suppressed. Keeper history uses journal versions. A frozen private step stays separate from live updates.</p>
+<h2>Paired observations</h2>
+<p>In Chrome, Tidal L and R used the same official Echo ticket and identical signals. Both guide comparisons at beat two matched across visible text, HTTP projections, event payloads, retained snapshots, storage, download availability and refusal messages. No private download was offered. K was the control. Iris first distinguished it at beat two through delivery instead of loss. Echo’s cue already differed on beat one.</p>
+<p>Independent dive names were replaced with DIVE. Authentication tokens and random session identities were excluded as credentials and independent login identifiers. The test retained role, storage keys and dive association. Transport request IDs, timing and timestamps were outside the observation. No score, world, partner status or partner table was excluded from the comparison if returned.</p>
+<table><tr><th>Eligible world-pair decision points<th>Silent<th>Iris sends<th>Echo sends
+<tr><td>Iris<td>23<td>23<td>15
+<tr><td>Echo<td>21<td>15<td>21</table>
+<p>Across 21 pairs, three beats, two seats and three modes, 118 of 378 comparisons had matching authorized inputs. All 118 matched. The projection contract is in data/projections.json. The first differing field and shortest history for each pair appear in evidence/performance/pairs.json.</p>
+<h2>Recovery and independent edits</h2>
+<p>Three isolated Chrome clients ran against two server processes sharing PostgreSQL. Iris disconnected after sealing. Echo resolved the pair. Iris reconnected on port 3972 and recovered iris/00/0/?. A fourth profile stayed at beat one through publication. Reversing the event list and retaining the latest projection matched a fresh read.</p>
+<p>IndexedDB retained a disconnected draft without advancing play. A dropped response recovered by original command key after reload. A competing bit superseded a draft. A simulated HTTP 401 required fresh sign-in and manual sync. Independent offline note edits retained the concurrent addition. A removal arriving first also suppressed the referenced tag after repeated delivery. Scores stayed unchanged.</p>
+<h2>Reader check and reproduction</h2>
+<p>The reader found “Whisper · ?” ambiguous between loss, delay and no send. With “Message lost. The sender chose a bit, but you cannot see which.” the reader correctly identified loss and explained why the chosen bit was unknown. Chrome exercised the guide at 390 px and the comparison matrix at 1366 px.</p>
+<p>Run npm run build, npm test and npm run part-b using the README setup. The performance folder contains every version, paired captures, recovery checks and annotation records.</p></section>
