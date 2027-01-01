@@ -9,7 +9,7 @@ launch() {
   IMAGE="$1" docker compose -p lucid up -d --no-build --wait --wait-timeout 150 || return 1
   docker compose -p lucid exec -T edge nginx -s reload || return 1
   curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8080/health || return 1
-  BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/rehearsal.cjs || return 1
+  BASE_URL=http://127.0.0.1:8080 node --env-file=.env scripts/gate.cjs || return 1
 }
 docker pull "$IMAGE"
 if launch "$IMAGE"; then
@@ -18,3 +18,5 @@ else
   if [ -n "$previous" ]; then launch "$previous"; fi
   exit 1
 fi
+
+

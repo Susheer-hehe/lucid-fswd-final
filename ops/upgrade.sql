@@ -1,4 +1,4 @@
-﻿ALTER TABLE decision ADD COLUMN IF NOT EXISTS receipt text;
+ALTER TABLE decision ADD COLUMN IF NOT EXISTS receipt text;
 ALTER TABLE decision ADD CONSTRAINT valid_actor CHECK(actor IN ('keeper','iris','echo'));
 ALTER TABLE decision ADD CONSTRAINT positive_version CHECK(version>0);
 ALTER TABLE dive ADD CONSTRAINT valid_identity CHECK(id ~ '^[a-z0-9-]{1,40}$');

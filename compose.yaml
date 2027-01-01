@@ -14,9 +14,9 @@ x-api: &api
     db:
       condition: service_healthy
     cache:
-      condition: service_started
+      condition: service_healthy
   healthcheck:
-    test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.ok?0:1))"]
+    test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/ready').then(r=>process.exit(r.ok?0:1))"]
     interval: 5s
     timeout: 4s
     retries: 20
@@ -36,6 +36,12 @@ services:
       retries: 30
   cache:
     image: redis:7-alpine
+    command: ["redis-server","--appendonly","yes"]
+    volumes: ["stream:/data"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 3s
+      retries: 20
   loom:
     <<: *api
     command: ["node","dist/worker.js"]
@@ -48,6 +54,9 @@ services:
       disable: true
   east: *api
   west: *api
+  frontend:
+    image: ${IMAGE:-lucid:local}
+    command: ["node","-e","require('express')().use(require('express').static('public')).listen(3000)"]
   edge:
     image: nginx:alpine
     ports: ["127.0.0.1:8080:80"]
@@ -55,9 +64,10 @@ services:
     depends_on:
       east: {condition: service_healthy}
       west: {condition: service_healthy}
+      frontend: {condition: service_started}
   prometheus:
     image: prom/prometheus:v3.5.0
-    volumes: ["./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    volumes: ["./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro","./ops/alerts.yml:/etc/prometheus/alerts.yml:ro","history:/prometheus"]
     expose: ["9090"]
   grafana:
     image: grafana/grafana:12.1.0
@@ -70,3 +80,7 @@ services:
       - ./ops/board.json:/var/lib/grafana/dashboards/board.json:ro
 volumes:
   pg:
+  stream:
+  history:
+
+

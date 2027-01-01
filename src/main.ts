@@ -276,12 +276,10 @@ class ConsoleApi {
     @Req() req: Request & { actor: string },
   ) {
     if (req.actor !== "keeper") throw new ForbiddenException();
-    const rows = await db
-      .getRepository(Bulletin)
-      .find({
-        where: { dive: id, interpretation: +seq },
-        order: { version: "ASC" },
-      });
+    const rows = await db.getRepository(Bulletin).find({
+      where: { dive: id, interpretation: +seq },
+      order: { version: "ASC" },
+    });
     const gap = rows.findIndex((r, i) => r.version !== i + 1);
     return gap < 0 ? rows : rows.slice(0, gap);
   }

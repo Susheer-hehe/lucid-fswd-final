@@ -1,0 +1,13 @@
+groups:
+  - name: lucid
+    interval: 5s
+    rules:
+      - alert: ReplicaUnavailable
+        expr: up{job="lucid"} == 0
+        for: 10s
+      - alert: PublicationDelayed
+        expr: lucid_publication_delay > 0
+        for: 10s
+      - alert: ProjectionStalled
+        expr: lucid_pending_seconds > 30
+        for: 5s
