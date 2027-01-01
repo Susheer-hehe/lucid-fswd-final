@@ -160,3 +160,14 @@ Run in PowerShell using two free API ports 3991 and 3992 and database port 56491
 The harness creates an isolated, persistent PostgreSQL data directory under TEMP, runs two Nest API processes, injects a failure only in this test database, restarts the database and one API, then stops them. It does not use the default developer database. See evidence/distributed/postgres.json. No SQL.js tests are included. The API still defaults to SQL.js outside this harness when DATABASE_URL is absent.
 
 Final run passed 17 checks. An earlier assertion incorrectly counted correction dispatches as original outbox rows. The corrected check separately requires eight rows for each of sequences 0, 1 and 2. This is restart persistence, not backup restoration. Redis delivery and Docker were outside the audit.
+
+## Part D · live demonstration and viva
+
+Open the [live guide](part-d/guide.md), [engineering board and self-review](part-d/engineering.md) and [three decision records](part-d/adr/). Copy the [appeal template](part-d/template/) to a new case folder on a fresh branch. Record and commit the prediction, reasoning and falsifier before executing the changed input.
+
+1. Run the original and changed atlases into separate folders with the existing Part A CLI. Compare history classes, the pure floor, exact lottery and tight worlds.
+2. Trace the requested interface and service changes. Save a focused before/after check and compare the original published view.
+3. Start from the affected seat, distinguish two explanations using a receipt or projection, and reconcile all three views. Preserve the original key.
+4. For the viva, explain Tidal L under Iris sending. Two equal tickets give 7 and 10, hence 17/2. The guide traces both histories, tile indexes, the upper bound and a second optimal witness.
+
+The live changes, interruption and examiner ruling are pending. Keep the completed bundle private and omit credentials.
