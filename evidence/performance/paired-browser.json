@@ -1,0 +1,1553 @@
+{
+  "L": {
+    "iris": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "iris/0//_": 0,
+          "iris/1//_": 0,
+          "iris/00/0/0": 1,
+          "iris/00/0/?": 0,
+          "iris/10/0/?": 0,
+          "iris/11/0/0": 0,
+          "iris/001/00/?": 0,
+          "iris/001/01/0": 0,
+          "iris/101/00/?": 1,
+          "iris/110/00/0": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "00",
+          "own": "0",
+          "message": "?",
+          "key": "iris/00/0/?"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 2,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": true,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "00",
+            "own": "0",
+            "message": "?",
+            "key": "iris/00/0/?"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / iris\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n0\n0\nYour decisions\n0\n\nShade → Shade\n\nWhisper · ? Message lost. The sender chose a bit, but you cannot see which.\n\niris/00/0/?\n\nPrescribed action 0\n\nYour instructions\n\nChoose 0",
+      "storage": {
+        "role": "iris",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "iris",
+            "id": "DIVE",
+            "tag": "view:iris:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "iris/0//_": 0,
+                  "iris/1//_": 0,
+                  "iris/00/0/0": 1,
+                  "iris/00/0/?": 0,
+                  "iris/10/0/?": 0,
+                  "iris/11/0/0": 0,
+                  "iris/001/00/?": 0,
+                  "iris/001/01/0": 0,
+                  "iris/101/00/?": 1,
+                  "iris/110/00/0": 0
+                },
+                "prescribed": 0,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "00",
+                  "own": "0",
+                  "message": "?",
+                  "key": "iris/00/0/?"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    },
+    "echo": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "echo/0//_": 0,
+          "echo/1//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/10/0/_": 0,
+          "echo/001/00/_": 0,
+          "echo/010/00/_": 0,
+          "echo/101/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "echo/0//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "01",
+            "own": "0",
+            "message": "_",
+            "key": "echo/01/0/_"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / echo\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n0\n1\nYour decisions\n0\n\nQuiet → Sound\n\nWhisper · No incoming message\n\necho/01/0/_\n\nPrescribed action 0\n\nYour instructions\n\nChoose 0",
+      "storage": {
+        "role": "echo",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "echo",
+            "id": "DIVE",
+            "tag": "view:echo:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "echo/0//_": 0,
+                  "echo/1//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "echo/10/0/_": 0,
+                  "echo/001/00/_": 0,
+                  "echo/010/00/_": 0,
+                  "echo/101/00/_": 1
+                },
+                "prescribed": 0,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "01",
+                  "own": "0",
+                  "message": "_",
+                  "key": "echo/01/0/_"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    }
+  },
+  "R": {
+    "iris": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "iris/0//_": 0,
+          "iris/1//_": 0,
+          "iris/00/0/0": 1,
+          "iris/00/0/?": 0,
+          "iris/10/0/?": 0,
+          "iris/11/0/0": 0,
+          "iris/001/00/?": 0,
+          "iris/001/01/0": 0,
+          "iris/101/00/?": 1,
+          "iris/110/00/0": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "00",
+          "own": "0",
+          "message": "?",
+          "key": "iris/00/0/?"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 2,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": true,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "00",
+            "own": "0",
+            "message": "?",
+            "key": "iris/00/0/?"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / iris\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n0\n0\nYour decisions\n0\n\nShade → Shade\n\nWhisper · ? Message lost. The sender chose a bit, but you cannot see which.\n\niris/00/0/?\n\nPrescribed action 0\n\nYour instructions\n\nChoose 0",
+      "storage": {
+        "role": "iris",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "iris",
+            "id": "DIVE",
+            "tag": "view:iris:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "iris/0//_": 0,
+                  "iris/1//_": 0,
+                  "iris/00/0/0": 1,
+                  "iris/00/0/?": 0,
+                  "iris/10/0/?": 0,
+                  "iris/11/0/0": 0,
+                  "iris/001/00/?": 0,
+                  "iris/001/01/0": 0,
+                  "iris/101/00/?": 1,
+                  "iris/110/00/0": 0
+                },
+                "prescribed": 0,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "00",
+                  "own": "0",
+                  "message": "?",
+                  "key": "iris/00/0/?"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    },
+    "echo": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "echo/0//_": 0,
+          "echo/1//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/10/0/_": 0,
+          "echo/001/00/_": 0,
+          "echo/010/00/_": 0,
+          "echo/101/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "echo/0//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "01",
+            "own": "0",
+            "message": "_",
+            "key": "echo/01/0/_"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / echo\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n0\n1\nYour decisions\n0\n\nQuiet → Sound\n\nWhisper · No incoming message\n\necho/01/0/_\n\nPrescribed action 0\n\nYour instructions\n\nChoose 0",
+      "storage": {
+        "role": "echo",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "echo",
+            "id": "DIVE",
+            "tag": "view:echo:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "echo/0//_": 0,
+                  "echo/1//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "echo/10/0/_": 0,
+                  "echo/001/00/_": 0,
+                  "echo/010/00/_": 0,
+                  "echo/101/00/_": 1
+                },
+                "prescribed": 0,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "01",
+                  "own": "0",
+                  "message": "_",
+                  "key": "echo/01/0/_"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    }
+  },
+  "K": {
+    "iris": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "iris/0//_": 0,
+          "iris/1//_": 0,
+          "iris/00/0/0": 1,
+          "iris/00/0/?": 0,
+          "iris/10/0/?": 0,
+          "iris/11/0/0": 0,
+          "iris/001/00/?": 0,
+          "iris/001/01/0": 0,
+          "iris/101/00/?": 1,
+          "iris/110/00/0": 0
+        },
+        "prescribed": 1,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "00",
+          "own": "0",
+          "message": "0",
+          "key": "iris/00/0/0"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 2,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": true,
+          "signal": {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "iris/0//_": 0,
+            "iris/1//_": 0,
+            "iris/00/0/0": 1,
+            "iris/00/0/?": 0,
+            "iris/10/0/?": 0,
+            "iris/11/0/0": 0,
+            "iris/001/00/?": 0,
+            "iris/001/01/0": 0,
+            "iris/101/00/?": 1,
+            "iris/110/00/0": 0
+          },
+          "prescribed": 1,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "00",
+            "own": "0",
+            "message": "0",
+            "key": "iris/00/0/0"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / iris\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n0\n0\nYour decisions\n0\n\nShade → Shade\n\nWhisper · 0\n\niris/00/0/0\n\nPrescribed action 1\n\nYour instructions\n\nChoose 1",
+      "storage": {
+        "role": "iris",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "iris",
+            "id": "DIVE",
+            "tag": "view:iris:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "iris/0//_": 0,
+                  "iris/1//_": 0,
+                  "iris/00/0/0": 1,
+                  "iris/00/0/?": 0,
+                  "iris/10/0/?": 0,
+                  "iris/11/0/0": 0,
+                  "iris/001/00/?": 0,
+                  "iris/001/01/0": 0,
+                  "iris/101/00/?": 1,
+                  "iris/110/00/0": 0
+                },
+                "prescribed": 1,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "00",
+                  "own": "0",
+                  "message": "0",
+                  "key": "iris/00/0/0"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    },
+    "echo": {
+      "http": {
+        "version": 3,
+        "kind": "official",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": {
+          "echo/0//_": 0,
+          "echo/1//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/10/0/_": 0,
+          "echo/001/00/_": 0,
+          "echo/010/00/_": 0,
+          "echo/101/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "10",
+          "own": "0",
+          "message": "_",
+          "key": "echo/10/0/_"
+        }
+      },
+      "events": [
+        {
+          "version": 1,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 1,
+          "submitted": false,
+          "signal": {
+            "prefix": "1",
+            "own": "",
+            "message": "_",
+            "key": "echo/1//_"
+          }
+        },
+        {
+          "version": 3,
+          "kind": "official",
+          "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+          "table": {
+            "echo/0//_": 0,
+            "echo/1//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "echo/10/0/_": 0,
+            "echo/001/00/_": 0,
+            "echo/010/00/_": 0,
+            "echo/101/00/_": 1
+          },
+          "prescribed": 0,
+          "phase": "Dreaming",
+          "channel": "echo",
+          "title": "The Rooms Below the Tide",
+          "beat": 2,
+          "submitted": false,
+          "signal": {
+            "prefix": "10",
+            "own": "0",
+            "message": "_",
+            "key": "echo/10/0/_"
+          }
+        }
+      ],
+      "text": "LUCID / DIVE / echo\nExit\nThe Rooms Below the Tide\nDreaming · v3\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 2\nPrivate signal\n1\n0\nYour decisions\n0\n\nSound → Quiet\n\nWhisper · No incoming message\n\necho/10/0/_\n\nPrescribed action 0\n\nYour instructions\n\nChoose 0",
+      "storage": {
+        "role": "echo",
+        "id": "DIVE",
+        "data": [
+          {
+            "role": "echo",
+            "id": "DIVE",
+            "tag": "view:echo:DIVE",
+            "snapshot": {
+              "s": {
+                "version": 3,
+                "kind": "official",
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "table": {
+                  "echo/0//_": 0,
+                  "echo/1//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "echo/10/0/_": 0,
+                  "echo/001/00/_": 0,
+                  "echo/010/00/_": 0,
+                  "echo/101/00/_": 1
+                },
+                "prescribed": 0,
+                "phase": "Dreaming",
+                "channel": "echo",
+                "title": "The Rooms Below the Tide",
+                "beat": 2,
+                "submitted": false,
+                "signal": {
+                  "prefix": "10",
+                  "own": "0",
+                  "message": "_",
+                  "key": "echo/10/0/_"
+                }
+              },
+              "atlas": {
+                "title": "The Rooms Below the Tide",
+                "weights": [
+                  2,
+                  5,
+                  3
+                ],
+                "sendAfter": 1,
+                "worlds": [
+                  {
+                    "id": "K",
+                    "place": "The bakery",
+                    "iris": "001",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "L",
+                    "place": "The loom",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "M",
+                    "place": "The jetty",
+                    "iris": "110",
+                    "echo": "101",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "N",
+                    "place": "The cistern",
+                    "iris": "110",
+                    "echo": "010",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "P",
+                    "place": "The fig tree",
+                    "iris": "101",
+                    "echo": "001",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "-++-"
+                    ]
+                  },
+                  {
+                    "id": "Q",
+                    "place": "The kilns",
+                    "iris": "001",
+                    "echo": "001",
+                    "link": "clear",
+                    "tiles": [
+                      "+--+",
+                      "-++-",
+                      "++X+"
+                    ]
+                  },
+                  {
+                    "id": "R",
+                    "place": "The lost stair",
+                    "iris": "001",
+                    "echo": "010",
+                    "link": "lost",
+                    "tiles": [
+                      "+--+",
+                      "+--+",
+                      "+--+"
+                    ]
+                  }
+                ],
+                "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+                "testDraw": true
+              },
+              "events": [],
+              "notes": {
+                "visible": []
+              },
+              "bulletins": []
+            }
+          }
+        ],
+        "local": {},
+        "sessionKeys": [
+          "seat"
+        ]
+      },
+      "downloads": [],
+      "links": 0,
+      "validation": {
+        "message": "Follow your assigned instruction",
+        "error": "Bad Request",
+        "statusCode": 400
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "version": 1,
+    "normal": {},
+    "reverse": {},
+    "completed": 0,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 2,
+    "normal": {
+      "iris": 0
+    },
+    "reverse": {
+      "echo": 0
+    },
+    "completed": 0,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 3,
+    "normal": {},
+    "reverse": {},
+    "completed": 1,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 4,
+    "normal": {
+      "echo": 0
+    },
+    "reverse": {
+      "iris": 1
+    },
+    "completed": 1,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 5,
+    "normal": {},
+    "reverse": {},
+    "completed": 2,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 6,
+    "normal": {
+      "iris": 0
+    },
+    "reverse": {
+      "echo": 1
+    },
+    "completed": 2,
+    "phase": "Dreaming"
+  },
+  {
+    "version": 7,
+    "normal": {},
+    "reverse": {},
+    "completed": 3,
+    "phase": "Awake"
+  },
+  {
+    "version": 8,
+    "normal": {},
+    "reverse": {},
+    "completed": 3,
+    "phase": "Published"
+  }
+]

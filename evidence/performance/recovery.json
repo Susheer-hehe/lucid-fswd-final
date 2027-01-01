@@ -1,0 +1,105 @@
+[
+  {
+    "replica": "3971 to 3972, PostgreSQL",
+    "next": {
+      "version": 3,
+      "kind": "rehearsal",
+      "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+      "table": null,
+      "prescribed": null,
+      "phase": "Dreaming",
+      "channel": "echo",
+      "title": "The Rooms Below the Tide",
+      "beat": 2,
+      "submitted": false,
+      "signal": {
+        "prefix": "00",
+        "own": "0",
+        "message": "?",
+        "key": "iris/00/0/?"
+      }
+    },
+    "frozen": "LUCID / balcony / iris\nExit\nThe Rooms Below the Tide\nDreaming · v1\necho\nLive\nVersion 1\nVersion 3\nDive\nAtlas\nRefresh\nBeat 1\nPrivate signal\n0\nYour decisions\n\nShade\n\nWhisper · No incoming message\n\niris/0//_\n\nChoose 0Choose 1",
+    "reordered": [
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "published": {
+      "histories": [
+        [
+          {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "iris/0//_",
+            "seat": "iris",
+            "choice": 0
+          },
+          {
+            "prefix": "0",
+            "own": "",
+            "message": "_",
+            "key": "echo/0//_",
+            "seat": "echo",
+            "choice": 0
+          }
+        ],
+        [
+          {
+            "prefix": "00",
+            "own": "0",
+            "message": "?",
+            "key": "iris/00/0/?",
+            "seat": "iris",
+            "choice": 1
+          },
+          {
+            "prefix": "01",
+            "own": "0",
+            "message": "_",
+            "key": "echo/01/0/_",
+            "seat": "echo",
+            "choice": 1
+          }
+        ],
+        [
+          {
+            "prefix": "001",
+            "own": "01",
+            "message": "?",
+            "key": "iris/001/01/?",
+            "seat": "iris",
+            "choice": 1
+          },
+          {
+            "prefix": "010",
+            "own": "01",
+            "message": "_",
+            "key": "echo/010/01/_",
+            "seat": "echo",
+            "choice": 0
+          }
+        ]
+      ],
+      "verified": true
+    },
+    "notes": "new survives",
+    "guideWidth": 390,
+    "comparisonWidth": 1366,
+    "mobile": {
+      "width": 390,
+      "content": 390
+    },
+    "layout": [
+      215,
+      709
+    ],
+    "keyboard": "Enter opened Archive with reduced motion"
+  }
+]

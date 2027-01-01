@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "uid": "balcony:1a758240-5f5f-4eb8-93dd-f25cd4623aa2",
+      "dive": "balcony",
+      "actor": "echo",
+      "payload": {
+        "tag": "1a758240-5f5f-4eb8-93dd-f25cd4623aa2",
+        "version": 1,
+        "text": "Arch",
+        "op": "add",
+        "seen": []
+      }
+    },
+    {
+      "uid": "balcony:466751d7-2131-43b5-9258-3faf01e4eaf2",
+      "dive": "balcony",
+      "actor": "iris",
+      "payload": {
+        "tag": "466751d7-2131-43b5-9258-3faf01e4eaf2",
+        "version": 1,
+        "text": "Arch",
+        "op": "remove",
+        "seen": [
+          "new"
+        ]
+      }
+    },
+    {
+      "uid": "balcony:new",
+      "dive": "balcony",
+      "actor": "echo",
+      "payload": {
+        "tag": "new",
+        "version": 1,
+        "text": "Arch",
+        "op": "add",
+        "seen": []
+      }
+    },
+    {
+      "uid": "balcony:old",
+      "dive": "balcony",
+      "actor": "iris",
+      "payload": {
+        "tag": "old",
+        "version": 1,
+        "text": "Arch",
+        "op": "add",
+        "seen": []
+      }
+    },
+    {
+      "uid": "balcony:rm",
+      "dive": "balcony",
+      "actor": "iris",
+      "payload": {
+        "tag": "rm",
+        "version": 1,
+        "text": "Arch",
+        "op": "remove",
+        "seen": [
+          "old"
+        ]
+      }
+    }
+  ],
+  "visible": [
+    {
+      "tag": "1a758240-5f5f-4eb8-93dd-f25cd4623aa2",
+      "version": 1,
+      "text": "Arch",
+      "op": "add",
+      "seen": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "denied": [
+    {
+      "role": "anonymous",
+      "operation": "read",
+      "status": 401
+    },
+    {
+      "role": "iris",
+      "operation": "open",
+      "status": 403
+    },
+    {
+      "role": "iris",
+      "operation": "/events",
+      "status": 403
+    },
+    {
+      "role": "iris",
+      "operation": "/notes",
+      "status": 403
+    },
+    {
+      "role": "iris",
+      "operation": "/bulletins",
+      "status": 403
+    },
+    {
+      "role": "iris",
+      "operation": "publish",
+      "status": 403
+    },
+    {
+      "role": "iris",
+      "operation": "choose",
+      "status": 403
+    },
+    {
+      "role": "echo",
+      "operation": "/events",
+      "status": 403
+    },
+    {
+      "role": "echo",
+      "operation": "/notes",
+      "status": 403
+    },
+    {
+      "role": "echo",
+      "operation": "/bulletins",
+      "status": 403
+    },
+    {
+      "role": "echo",
+      "operation": "publish",
+      "status": 403
+    },
+    {
+      "role": "echo",
+      "operation": "choose",
+      "status": 403
+    }
+  ],
+  "competingChoices": [
+    201,
+    409
+  ],
+  "duplicateFinish": true,
+  "journalVersions": [
+    1,
+    2,
+    3
+  ],
+  "partnerView": {
+    "version": 1,
+    "kind": "rehearsal",
+    "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+    "table": null,
+    "prescribed": null,
+    "phase": "Dreaming",
+    "channel": "echo",
+    "title": "The Rooms Below the Tide",
+    "beat": 1,
+    "submitted": false,
+    "signal": {
+      "prefix": "0",
+      "own": "",
+      "message": "_",
+      "key": "echo/0//_"
+    }
+  }
+}

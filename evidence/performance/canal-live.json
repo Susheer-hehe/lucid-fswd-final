@@ -1,0 +1,3000 @@
+{
+  "history": [
+    {
+      "keeper": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      },
+      "iris": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      },
+      "echo": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 1,
+        "world": "D",
+        "channel": "silent",
+        "trace": [],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 1,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 1,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 2,
+        "world": "D",
+        "channel": "silent",
+        "trace": [],
+        "pending": {
+          "iris": 0
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 2,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": true,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 1,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 3,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 3,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "version": 3,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 4,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          }
+        ],
+        "pending": {
+          "echo": 0
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 3,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "version": 4,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": true,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 5,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 3,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 5,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "_",
+          "key": "iris/011/00/_"
+        }
+      },
+      "echo": {
+        "version": 5,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 1,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "_",
+          "key": "echo/011/00/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 6,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {
+          "iris": 0
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 3,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 6,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": 0,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": true,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "_",
+          "key": "iris/011/00/_"
+        }
+      },
+      "echo": {
+        "version": 5,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": 1,
+        "phase": "Dreaming",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "_",
+          "key": "echo/011/00/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Awake",
+        "version": 7,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 9,
+          "eligible": 9,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 9,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 7,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "iris/0//_": 0,
+          "iris/00/0/_": 0,
+          "iris/01/0/_": 0,
+          "iris/000/00/_": 0,
+          "iris/011/00/_": 0
+        },
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "000",
+          "message": "_",
+          "key": "iris/011/000/_"
+        }
+      },
+      "echo": {
+        "version": 7,
+        "kind": "official",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": {
+          "echo/0//_": 0,
+          "echo/00/0/_": 0,
+          "echo/01/0/_": 0,
+          "echo/000/00/_": 0,
+          "echo/011/00/_": 1
+        },
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "silent",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "001",
+          "message": "_",
+          "key": "echo/011/001/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 9,
+          "eligible": 9,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 9,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "iris/011/00/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "echo/011/00/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true,
+          "expected": "15/2",
+          "probability": "3/4",
+          "guarantee": "15/2"
+        }
+      },
+      "iris": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 9,
+          "eligible": 9,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 9,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "iris/011/00/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "echo/011/00/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true,
+          "expected": "15/2",
+          "probability": "3/4",
+          "guarantee": "15/2"
+        }
+      },
+      "echo": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "silent",
+        "trace": [
+          {
+            "iris": 0,
+            "echo": 0
+          },
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 0,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "official",
+        "draw": {
+          "id": "b320ad3a-f513-4c39-8f98-6057cea2df42",
+          "test": false,
+          "certificate": {
+            "value": "15/2",
+            "support": [
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  9,
+                  9,
+                  3
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 0,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 1
+                },
+                "pay": [
+                  9,
+                  9,
+                  3,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 0,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  9,
+                  3,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              },
+              {
+                "policy": {
+                  "echo/0//_": 0,
+                  "iris/0//_": 0,
+                  "echo/00/0/_": 0,
+                  "echo/01/0/_": 0,
+                  "iris/00/0/_": 0,
+                  "iris/01/0/_": 0,
+                  "echo/000/00/_": 0,
+                  "echo/011/00/_": 1,
+                  "iris/000/00/_": 1,
+                  "iris/011/00/_": 0
+                },
+                "pay": [
+                  3,
+                  9,
+                  9,
+                  9
+                ],
+                "tickets": "1",
+                "probability": "1/4"
+              }
+            ],
+            "worldWeights": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "expected": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2"
+            ],
+            "tight": [
+              "A/clear",
+              "B/clear",
+              "C/clear",
+              "D/clear"
+            ],
+            "upper": [
+              "15/2",
+              "15/2",
+              "15/2",
+              "15/2",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "7",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "13/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "9/2",
+              "4",
+              "4",
+              "4",
+              "4"
+            ]
+          },
+          "intervals": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          "ticket": "2",
+          "total": "4",
+          "index": 2,
+          "policy": {
+            "echo/0//_": 0,
+            "iris/0//_": 0,
+            "echo/00/0/_": 0,
+            "echo/01/0/_": 0,
+            "iris/00/0/_": 0,
+            "iris/01/0/_": 0,
+            "echo/000/00/_": 0,
+            "echo/011/00/_": 1,
+            "iris/000/00/_": 0,
+            "iris/011/00/_": 0
+          }
+        },
+        "title": "Lantern Canal",
+        "result": {
+          "total": 9,
+          "eligible": 9,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 3,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 9,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "iris/011/00/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "_",
+                "key": "echo/011/00/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true,
+          "expected": "15/2",
+          "probability": "3/4",
+          "guarantee": "15/2"
+        }
+      }
+    }
+  ],
+  "journal": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "command": {
+        "kind": "official",
+        "key": "step-0",
+        "version": 0,
+        "action": "open",
+        "world": "D",
+        "channel": "silent"
+      }
+    },
+    {
+      "version": 2,
+      "actor": "iris",
+      "command": {
+        "beat": 1,
+        "key": "step-1",
+        "version": 1,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 3,
+      "actor": "echo",
+      "command": {
+        "beat": 1,
+        "key": "step-2",
+        "version": 1,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 4,
+      "actor": "echo",
+      "command": {
+        "beat": 2,
+        "key": "step-3",
+        "version": 3,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 5,
+      "actor": "iris",
+      "command": {
+        "beat": 2,
+        "key": "step-4",
+        "version": 3,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 6,
+      "actor": "iris",
+      "command": {
+        "beat": 3,
+        "key": "step-5",
+        "version": 5,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 7,
+      "actor": "echo",
+      "command": {
+        "beat": 3,
+        "key": "step-6",
+        "version": 5,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 1
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "command": {
+        "key": "step-7",
+        "version": 7,
+        "action": "publish"
+      }
+    }
+  ]
+}

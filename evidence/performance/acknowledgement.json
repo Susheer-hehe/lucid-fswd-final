@@ -1,0 +1,24 @@
+{
+  "dropped": true,
+  "reload": "original command recovered once",
+  "secondProfile": "superseded",
+  "expired": "401 then same seat sign-in and manual sync",
+  "final": {
+    "version": 6,
+    "kind": "rehearsal",
+    "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+    "table": null,
+    "prescribed": null,
+    "phase": "Dreaming",
+    "channel": "silent",
+    "title": "The Rooms Below the Tide",
+    "beat": 3,
+    "submitted": true,
+    "signal": {
+      "prefix": "001",
+      "own": "10",
+      "message": "_",
+      "key": "iris/001/10/_"
+    }
+  }
+}

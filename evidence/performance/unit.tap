@@ -1,0 +1,406 @@
+﻿TAP version 13
+# Subtest: audience sees only publication and unknown roles see nothing
+ok 1 - audience sees only publication and unknown roles see nothing
+  ---
+  duration_ms: 2.8352
+  type: 'test'
+  ...
+# Subtest: a stale command cannot seal the next beat
+ok 2 - a stale command cannot seal the next beat
+  ---
+  duration_ms: 0.3054
+  type: 'test'
+  ...
+# Subtest: iris cannot submit for partner, open or publish
+ok 3 - iris cannot submit for partner, open or publish
+  ---
+  duration_ms: 0.2742
+  type: 'test'
+  ...
+# Subtest: echo cannot submit for partner, open or publish
+ok 4 - echo cannot submit for partner, open or publish
+  ---
+  duration_ms: 0.1833
+  type: 'test'
+  ...
+# Subtest: recorded ticket requires explicit test mode
+ok 5 - recorded ticket requires explicit test mode
+  ---
+  duration_ms: 3.6543
+  type: 'test'
+  ...
+# Subtest: published review rejects altered interval and assignment
+ok 6 - published review rejects altered interval and assignment
+  ---
+  duration_ms: 1.2567
+  type: 'test'
+  ...
+# Subtest: duplicate addition retains one add tag and removal matches trimmed text
+ok 7 - duplicate addition retains one add tag and removal matches trimmed text
+  ---
+  duration_ms: 0.2525
+  type: 'test'
+  ...
+# Subtest: first cue
+ok 8 - first cue
+  ---
+  duration_ms: 1.0271
+  type: 'test'
+  ...
+# Subtest: sleeper
+ok 9 - sleeper
+  ---
+  duration_ms: 0.1421
+  type: 'test'
+  ...
+# Subtest: keeper
+ok 10 - keeper
+  ---
+  duration_ms: 0.4313
+  type: 'test'
+  ...
+# Subtest: no score yet
+ok 11 - no score yet
+  ---
+  duration_ms: 0.1988
+  type: 'test'
+  ...
+# Subtest: first request
+ok 12 - first request
+  ---
+  duration_ms: 0.2664
+  type: 'test'
+  ...
+# Subtest: roster
+ok 13 - roster
+  ---
+  duration_ms: 0.2446
+  type: 'test'
+  ...
+# Subtest: frame
+ok 14 - frame
+  ---
+  duration_ms: 0.1953
+  type: 'test'
+  ...
+# Subtest: lens
+ok 15 - lens
+  ---
+  duration_ms: 0.2747
+  type: 'test'
+  ...
+# Subtest: opening version
+ok 16 - opening version
+  ---
+  duration_ms: 0.1379
+  type: 'test'
+  ...
+# Subtest: seal
+ok 17 - seal
+  ---
+  duration_ms: 0.2452
+  type: 'test'
+  ...
+# Subtest: reject title
+ok 18 - reject title
+  ---
+  duration_ms: 2.3644
+  type: 'test'
+  ...
+# Subtest: reject extra
+ok 19 - reject extra
+  ---
+  duration_ms: 0.1987
+  type: 'test'
+  ...
+# Subtest: reject missing
+ok 20 - reject missing
+  ---
+  duration_ms: 0.168
+  type: 'test'
+  ...
+# Subtest: reject weights
+ok 21 - reject weights
+  ---
+  duration_ms: 0.1858
+  type: 'test'
+  ...
+# Subtest: reject type
+ok 22 - reject type
+  ---
+  duration_ms: 0.1712
+  type: 'test'
+  ...
+# Subtest: reject fraction
+ok 23 - reject fraction
+  ---
+  duration_ms: 0.1701
+  type: 'test'
+  ...
+# Subtest: reject short
+ok 24 - reject short
+  ---
+  duration_ms: 0.1429
+  type: 'test'
+  ...
+# Subtest: reject early
+ok 25 - reject early
+  ---
+  duration_ms: 0.1363
+  type: 'test'
+  ...
+# Subtest: reject late
+ok 26 - reject late
+  ---
+  duration_ms: 0.1774
+  type: 'test'
+  ...
+# Subtest: reject duplicate
+ok 27 - reject duplicate
+  ---
+  duration_ms: 0.2898
+  type: 'test'
+  ...
+# Subtest: reject lower
+ok 28 - reject lower
+  ---
+  duration_ms: 0.1801
+  type: 'test'
+  ...
+# Subtest: reject place
+ok 29 - reject place
+  ---
+  duration_ms: 0.1523
+  type: 'test'
+  ...
+# Subtest: reject link
+ok 30 - reject link
+  ---
+  duration_ms: 0.1286
+  type: 'test'
+  ...
+# Subtest: reject unknown
+ok 31 - reject unknown
+  ---
+  duration_ms: 0.0916
+  type: 'test'
+  ...
+# Subtest: reject iris
+ok 32 - reject iris
+  ---
+  duration_ms: 0.1024
+  type: 'test'
+  ...
+# Subtest: reject echo
+ok 33 - reject echo
+  ---
+  duration_ms: 0.1027
+  type: 'test'
+  ...
+# Subtest: reject tiles
+ok 34 - reject tiles
+  ---
+  duration_ms: 0.094
+  type: 'test'
+  ...
+# Subtest: reject length
+ok 35 - reject length
+  ---
+  duration_ms: 0.0864
+  type: 'test'
+  ...
+# Subtest: reject few
+ok 36 - reject few
+  ---
+  duration_ms: 0.0934
+  type: 'test'
+  ...
+# Subtest: reject many
+ok 37 - reject many
+  ---
+  duration_ms: 0.1015
+  type: 'test'
+  ...
+# Subtest: revision retains bytes
+ok 38 - revision retains bytes
+  ---
+  duration_ms: 0.4405
+  type: 'test'
+  ...
+# Subtest: persistent delivery and no acknowledgement
+ok 39 - persistent delivery and no acknowledgement
+  ---
+  duration_ms: 0.7602
+  type: 'test'
+  ...
+# Subtest: fracture stays, last beat counts for diagnosis
+ok 40 - fracture stays, last beat counts for diagnosis
+  ---
+  duration_ms: 0.3929
+  type: 'test'
+  ...
+# Subtest: manual rehearsal
+ok 41 - manual rehearsal
+  ---
+  duration_ms: 1.693
+  type: 'test'
+  ...
+# Subtest: unsafe mix
+ok 42 - unsafe mix
+  ---
+  duration_ms: 0.3981
+  type: 'test'
+  ...
+# Subtest: dispute and keeper
+ok 43 - dispute and keeper
+  ---
+  duration_ms: 2.6492
+  type: 'test'
+  ...
+# Subtest: exact comparison beyond floating point
+ok 44 - exact comparison beyond floating point
+  ---
+  duration_ms: 0.197
+  type: 'test'
+  ...
+# Subtest: zero payoff differs from infeasible
+ok 45 - zero payoff differs from infeasible
+  ---
+  duration_ms: 0.5713
+  type: 'test'
+  ...
+# Subtest: 1 silent
+ok 46 - 1 silent
+  ---
+  duration_ms: 1.3477
+  type: 'test'
+  ...
+# Subtest: 1 iris
+ok 47 - 1 iris
+  ---
+  duration_ms: 2.3017
+  type: 'test'
+  ...
+# Subtest: 1 echo
+ok 48 - 1 echo
+  ---
+  duration_ms: 0.8359
+  type: 'test'
+  ...
+# Subtest: 17 silent
+ok 49 - 17 silent
+  ---
+  duration_ms: 0.4657
+  type: 'test'
+  ...
+# Subtest: 17 iris
+ok 50 - 17 iris
+  ---
+  duration_ms: 0.7157
+  type: 'test'
+  ...
+# Subtest: 17 echo
+ok 51 - 17 echo
+  ---
+  duration_ms: 0.8035
+  type: 'test'
+  ...
+# Subtest: 301 silent
+ok 52 - 301 silent
+  ---
+  duration_ms: 0.3105
+  type: 'test'
+  ...
+# Subtest: 301 iris
+ok 53 - 301 iris
+  ---
+  duration_ms: 0.5228
+  type: 'test'
+  ...
+# Subtest: 301 echo
+ok 54 - 301 echo
+  ---
+  duration_ms: 0.5857
+  type: 'test'
+  ...
+# Subtest: 799 silent
+ok 55 - 799 silent
+  ---
+  duration_ms: 1.0335
+  type: 'test'
+  ...
+# Subtest: 799 iris
+ok 56 - 799 iris
+  ---
+  duration_ms: 0.7032
+  type: 'test'
+  ...
+# Subtest: 799 echo
+ok 57 - 799 echo
+  ---
+  duration_ms: 0.5816
+  type: 'test'
+  ...
+# Subtest: independent lantern
+ok 58 - independent lantern
+  ---
+  duration_ms: 61.7374
+  type: 'test'
+  ...
+# Subtest: independent tidal
+ok 59 - independent tidal
+  ---
+  duration_ms: 835.0298
+  type: 'test'
+  ...
+# Subtest: independently verify generated impossibility
+ok 60 - independently verify generated impossibility
+  ---
+  duration_ms: 0.5758
+  type: 'test'
+  ...
+# Subtest: iris sealed partner is invisible
+ok 61 - iris sealed partner is invisible
+  ---
+  duration_ms: 2.5572
+  type: 'test'
+  ...
+# Subtest: echo sealed partner is invisible
+ok 62 - echo sealed partner is invisible
+  ---
+  duration_ms: 0.417
+  type: 'test'
+  ...
+# Subtest: official action is local
+ok 63 - official action is local
+  ---
+  duration_ms: 6.2712
+  type: 'test'
+  ...
+# Subtest: fracture completes and publication is terminal
+ok 64 - fracture completes and publication is terminal
+  ---
+  duration_ms: 0.622
+  type: 'test'
+  ...
+# Subtest: observed remove commutes across frames and tags
+ok 65 - observed remove commutes across frames and tags
+  ---
+  duration_ms: 0.339
+  type: 'test'
+  ...
+# Subtest: wrong revision
+ok 66 - wrong revision
+  ---
+  duration_ms: 0.1518
+  type: 'test'
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 66
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1447.7766

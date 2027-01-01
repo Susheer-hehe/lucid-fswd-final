@@ -1,0 +1,47 @@
+[
+  {
+    "role": "keeper",
+    "delivered": [
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "reads": 2,
+    "final": 8,
+    "matched": true
+  },
+  {
+    "role": "iris",
+    "delivered": [
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "reads": 2,
+    "final": 8,
+    "matched": true
+  },
+  {
+    "role": "echo",
+    "delivered": [
+      8,
+      7,
+      5,
+      3,
+      1
+    ],
+    "reads": 2,
+    "final": 8,
+    "matched": true
+  }
+]

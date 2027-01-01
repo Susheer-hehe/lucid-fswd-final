@@ -1,0 +1,67 @@
+{
+  "prescribed": 0,
+  "key": "iris/00/0/?",
+  "review": {
+    "histories": [
+      [
+        {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_",
+          "seat": "iris",
+          "choice": 0
+        },
+        {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_",
+          "seat": "echo",
+          "choice": 0
+        }
+      ],
+      [
+        {
+          "prefix": "00",
+          "own": "0",
+          "message": "?",
+          "key": "iris/00/0/?",
+          "seat": "iris",
+          "choice": 0
+        },
+        {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_",
+          "seat": "echo",
+          "choice": 0
+        }
+      ],
+      [
+        {
+          "prefix": "001",
+          "own": "00",
+          "message": "?",
+          "key": "iris/001/00/?",
+          "seat": "iris",
+          "choice": 0
+        },
+        {
+          "prefix": "010",
+          "own": "00",
+          "message": "_",
+          "key": "echo/010/00/_",
+          "seat": "echo",
+          "choice": 0
+        }
+      ]
+    ],
+    "verified": true,
+    "expected": "17/2",
+    "probability": "1/2",
+    "guarantee": "17/2"
+  },
+  "draw": "931b426a-714f-4ab5-9c71-9df52301e2c2"
+}

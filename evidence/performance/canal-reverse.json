@@ -1,0 +1,1086 @@
+{
+  "history": [
+    {
+      "keeper": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      },
+      "iris": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      },
+      "echo": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "Lantern Canal"
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 1,
+        "world": "D",
+        "channel": "iris",
+        "trace": [],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 2,
+        "world": "D",
+        "channel": "iris",
+        "trace": [],
+        "pending": {
+          "echo": 0
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 2,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 1,
+        "submitted": true,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 3,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 4,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {
+          "iris": 1
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 4,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": true,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "iris/01/0/_"
+        }
+      },
+      "echo": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 5,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "01",
+          "message": "_",
+          "key": "iris/011/01/_"
+        }
+      },
+      "echo": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "1",
+          "key": "echo/011/00/1"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 6,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          }
+        ],
+        "pending": {
+          "echo": 1
+        },
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 1,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "01",
+          "message": "_",
+          "key": "iris/011/01/_"
+        }
+      },
+      "echo": {
+        "version": 6,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 3,
+        "submitted": true,
+        "signal": {
+          "prefix": "011",
+          "own": "00",
+          "message": "1",
+          "key": "echo/011/00/1"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Awake",
+        "version": 7,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "echo": 1,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 7,
+          "eligible": 7,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 7,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "010",
+          "message": "_",
+          "key": "iris/011/010/_"
+        }
+      },
+      "echo": {
+        "version": 7,
+        "kind": "rehearsal",
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "table": null,
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "iris",
+        "title": "Lantern Canal",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "011",
+          "own": "001",
+          "message": "1",
+          "key": "echo/011/001/1"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "echo": 1,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 7,
+          "eligible": 7,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "01",
+                "message": "_",
+                "key": "iris/011/01/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "1",
+                "key": "echo/011/00/1",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true
+        }
+      },
+      "iris": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "echo": 1,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 7,
+          "eligible": 7,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "01",
+                "message": "_",
+                "key": "iris/011/01/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "1",
+                "key": "echo/011/00/1",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true
+        }
+      },
+      "echo": {
+        "phase": "Published",
+        "version": 8,
+        "world": "D",
+        "channel": "iris",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 0
+          },
+          {
+            "echo": 1,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+        "kind": "rehearsal",
+        "title": "Lantern Canal",
+        "result": {
+          "total": 7,
+          "eligible": 7,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 1,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "-",
+              "points": 0,
+              "total": 1,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "1"
+              ],
+              "pair": "01",
+              "index": 1,
+              "tile": "+",
+              "points": 6,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "iris/01/0/_",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "011",
+                "own": "01",
+                "message": "_",
+                "key": "iris/011/01/_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "011",
+                "own": "00",
+                "message": "1",
+                "key": "echo/011/00/1",
+                "seat": "echo",
+                "choice": 1
+              }
+            ]
+          ],
+          "verified": true
+        }
+      }
+    }
+  ],
+  "journal": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "command": {
+        "key": "step-0",
+        "version": 0,
+        "action": "open",
+        "world": "D",
+        "channel": "iris"
+      }
+    },
+    {
+      "version": 2,
+      "actor": "echo",
+      "command": {
+        "beat": 1,
+        "key": "step-1",
+        "version": 1,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 3,
+      "actor": "iris",
+      "command": {
+        "beat": 1,
+        "key": "step-2",
+        "version": 1,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 4,
+      "actor": "iris",
+      "command": {
+        "beat": 2,
+        "key": "step-3",
+        "version": 3,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 1
+      }
+    },
+    {
+      "version": 5,
+      "actor": "echo",
+      "command": {
+        "beat": 2,
+        "key": "step-4",
+        "version": 3,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 6,
+      "actor": "echo",
+      "command": {
+        "beat": 3,
+        "key": "step-5",
+        "version": 5,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 1
+      }
+    },
+    {
+      "version": 7,
+      "actor": "iris",
+      "command": {
+        "beat": 3,
+        "key": "step-6",
+        "version": 5,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "command": {
+        "key": "step-7",
+        "version": 7,
+        "action": "publish"
+      }
+    }
+  ]
+}

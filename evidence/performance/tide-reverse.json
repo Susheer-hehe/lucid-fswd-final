@@ -1,0 +1,1086 @@
+{
+  "history": [
+    {
+      "keeper": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "The Rooms Below the Tide"
+      },
+      "iris": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "The Rooms Below the Tide"
+      },
+      "echo": {
+        "phase": "Asleep",
+        "version": 0,
+        "title": "The Rooms Below the Tide"
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 1,
+        "world": "L",
+        "channel": "echo",
+        "trace": [],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 2,
+        "world": "L",
+        "channel": "echo",
+        "trace": [],
+        "pending": {
+          "echo": 0
+        },
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 0,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": []
+        }
+      },
+      "iris": {
+        "version": 1,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 1,
+        "submitted": false,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "iris/0//_"
+        }
+      },
+      "echo": {
+        "version": 2,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 1,
+        "submitted": true,
+        "signal": {
+          "prefix": "0",
+          "own": "",
+          "message": "_",
+          "key": "echo/0//_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 3,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 2,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "00",
+          "own": "0",
+          "message": "?",
+          "key": "iris/00/0/?"
+        }
+      },
+      "echo": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 4,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          }
+        ],
+        "pending": {
+          "iris": 1
+        },
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 2,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 4,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": true,
+        "signal": {
+          "prefix": "00",
+          "own": "0",
+          "message": "?",
+          "key": "iris/00/0/?"
+        }
+      },
+      "echo": {
+        "version": 3,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 2,
+        "submitted": false,
+        "signal": {
+          "prefix": "01",
+          "own": "0",
+          "message": "_",
+          "key": "echo/01/0/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 5,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 7,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "001",
+          "own": "01",
+          "message": "?",
+          "key": "iris/001/01/?"
+        }
+      },
+      "echo": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "010",
+          "own": "01",
+          "message": "_",
+          "key": "echo/010/01/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Dreaming",
+        "version": 6,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          }
+        ],
+        "pending": {
+          "echo": 0
+        },
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 7,
+          "eligible": null,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 5,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 3,
+        "submitted": false,
+        "signal": {
+          "prefix": "001",
+          "own": "01",
+          "message": "?",
+          "key": "iris/001/01/?"
+        }
+      },
+      "echo": {
+        "version": 6,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Dreaming",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 3,
+        "submitted": true,
+        "signal": {
+          "prefix": "010",
+          "own": "01",
+          "message": "_",
+          "key": "echo/010/01/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Awake",
+        "version": 7,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "echo": 0,
+            "iris": 1
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 10,
+          "eligible": 10,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "0"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "+",
+              "points": 3,
+              "total": 10,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        }
+      },
+      "iris": {
+        "version": 7,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "001",
+          "own": "011",
+          "message": "?",
+          "key": "iris/001/011/?"
+        }
+      },
+      "echo": {
+        "version": 7,
+        "kind": "rehearsal",
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "table": null,
+        "prescribed": null,
+        "phase": "Awake",
+        "channel": "echo",
+        "title": "The Rooms Below the Tide",
+        "beat": 4,
+        "submitted": false,
+        "signal": {
+          "prefix": "010",
+          "own": "010",
+          "message": "_",
+          "key": "echo/010/010/_"
+        }
+      }
+    },
+    {
+      "keeper": {
+        "phase": "Published",
+        "version": 8,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "echo": 0,
+            "iris": 1
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 10,
+          "eligible": 10,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "0"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "+",
+              "points": 3,
+              "total": 10,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "00",
+                "own": "0",
+                "message": "?",
+                "key": "iris/00/0/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ],
+            [
+              {
+                "prefix": "001",
+                "own": "01",
+                "message": "?",
+                "key": "iris/001/01/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "010",
+                "own": "01",
+                "message": "_",
+                "key": "echo/010/01/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ]
+          ],
+          "verified": true
+        }
+      },
+      "iris": {
+        "phase": "Published",
+        "version": 8,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "echo": 0,
+            "iris": 1
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 10,
+          "eligible": 10,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "0"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "+",
+              "points": 3,
+              "total": 10,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "00",
+                "own": "0",
+                "message": "?",
+                "key": "iris/00/0/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ],
+            [
+              {
+                "prefix": "001",
+                "own": "01",
+                "message": "?",
+                "key": "iris/001/01/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "010",
+                "own": "01",
+                "message": "_",
+                "key": "echo/010/01/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ]
+          ],
+          "verified": true
+        }
+      },
+      "echo": {
+        "phase": "Published",
+        "version": 8,
+        "world": "L",
+        "channel": "echo",
+        "trace": [
+          {
+            "echo": 0,
+            "iris": 0
+          },
+          {
+            "iris": 1,
+            "echo": 1
+          },
+          {
+            "echo": 0,
+            "iris": 1
+          }
+        ],
+        "pending": {},
+        "revision": "6f499247823d16a4a662019946594d7890aa486c05efbbb4eee933f72befdf32",
+        "kind": "rehearsal",
+        "title": "The Rooms Below the Tide",
+        "result": {
+          "total": 10,
+          "eligible": 10,
+          "broken": false,
+          "fracture": null,
+          "log": [
+            {
+              "beat": 1,
+              "signals": [
+                "0",
+                "0"
+              ],
+              "pair": "00",
+              "index": 0,
+              "tile": "+",
+              "points": 2,
+              "total": 2,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 2,
+              "signals": [
+                "0",
+                "1"
+              ],
+              "pair": "11",
+              "index": 3,
+              "tile": "+",
+              "points": 5,
+              "total": 7,
+              "broken": false,
+              "fracture": null
+            },
+            {
+              "beat": 3,
+              "signals": [
+                "1",
+                "0"
+              ],
+              "pair": "10",
+              "index": 2,
+              "tile": "+",
+              "points": 3,
+              "total": 10,
+              "broken": false,
+              "fracture": null
+            }
+          ]
+        },
+        "review": {
+          "histories": [
+            [
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "iris/0//_",
+                "seat": "iris",
+                "choice": 0
+              },
+              {
+                "prefix": "0",
+                "own": "",
+                "message": "_",
+                "key": "echo/0//_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ],
+            [
+              {
+                "prefix": "00",
+                "own": "0",
+                "message": "?",
+                "key": "iris/00/0/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "01",
+                "own": "0",
+                "message": "_",
+                "key": "echo/01/0/_",
+                "seat": "echo",
+                "choice": 1
+              }
+            ],
+            [
+              {
+                "prefix": "001",
+                "own": "01",
+                "message": "?",
+                "key": "iris/001/01/?",
+                "seat": "iris",
+                "choice": 1
+              },
+              {
+                "prefix": "010",
+                "own": "01",
+                "message": "_",
+                "key": "echo/010/01/_",
+                "seat": "echo",
+                "choice": 0
+              }
+            ]
+          ],
+          "verified": true
+        }
+      }
+    }
+  ],
+  "journal": [
+    {
+      "version": 1,
+      "actor": "keeper",
+      "command": {
+        "key": "step-0",
+        "version": 0,
+        "action": "open",
+        "world": "L",
+        "channel": "echo"
+      }
+    },
+    {
+      "version": 2,
+      "actor": "echo",
+      "command": {
+        "beat": 1,
+        "key": "step-1",
+        "version": 1,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 3,
+      "actor": "iris",
+      "command": {
+        "beat": 1,
+        "key": "step-2",
+        "version": 1,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 0
+      }
+    },
+    {
+      "version": 4,
+      "actor": "iris",
+      "command": {
+        "beat": 2,
+        "key": "step-3",
+        "version": 3,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 1
+      }
+    },
+    {
+      "version": 5,
+      "actor": "echo",
+      "command": {
+        "beat": 2,
+        "key": "step-4",
+        "version": 3,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 1
+      }
+    },
+    {
+      "version": 6,
+      "actor": "echo",
+      "command": {
+        "beat": 3,
+        "key": "step-5",
+        "version": 5,
+        "action": "choose",
+        "seat": "echo",
+        "bit": 0
+      }
+    },
+    {
+      "version": 7,
+      "actor": "iris",
+      "command": {
+        "beat": 3,
+        "key": "step-6",
+        "version": 5,
+        "action": "choose",
+        "seat": "iris",
+        "bit": 1
+      }
+    },
+    {
+      "version": 8,
+      "actor": "keeper",
+      "command": {
+        "key": "step-7",
+        "version": 7,
+        "action": "publish"
+      }
+    }
+  ]
+}

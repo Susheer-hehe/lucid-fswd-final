@@ -1,0 +1,2071 @@
+[
+  {
+    "role": "iris",
+    "channel": "silent",
+    "eligible": 23,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/_",
+            "iris/10/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/_",
+            "iris/10/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": null
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  },
+  {
+    "role": "echo",
+    "channel": "silent",
+    "eligible": 21,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "echo/0//_",
+            "echo/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/_",
+            "echo/01/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/_",
+            "echo/01/0/_"
+          ]
+        }
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  },
+  {
+    "role": "iris",
+    "channel": "iris",
+    "eligible": 23,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/_",
+            "iris/10/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/_",
+            "iris/10/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": null
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  },
+  {
+    "role": "echo",
+    "channel": "iris",
+    "eligible": 15,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "echo/0//_",
+            "echo/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "?",
+            "0"
+          ],
+          "prefixes": [
+            "echo/01/0/?",
+            "echo/01/0/0"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/?",
+            "echo/00/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/?",
+            "echo/00/0/0"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/0",
+            "echo/00/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/0",
+            "echo/00/0/0"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "0",
+            "?"
+          ],
+          "prefixes": [
+            "echo/01/0/0",
+            "echo/01/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "?",
+            "0"
+          ],
+          "prefixes": [
+            "echo/00/0/?",
+            "echo/00/0/0"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/?",
+            "echo/01/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/0",
+            "echo/01/0/?"
+          ]
+        }
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  },
+  {
+    "role": "iris",
+    "channel": "echo",
+    "eligible": 15,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "0",
+            "?"
+          ],
+          "prefixes": [
+            "iris/00/0/0",
+            "iris/00/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "0",
+            "?"
+          ],
+          "prefixes": [
+            "iris/00/0/0",
+            "iris/00/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "iris/0//_",
+            "iris/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "?",
+            "0"
+          ],
+          "prefixes": [
+            "iris/00/0/?",
+            "iris/00/0/0"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/0",
+            "iris/10/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "11",
+            "10"
+          ],
+          "prefixes": [
+            "iris/11/0/0",
+            "iris/10/0/?"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "iris/1//_",
+            "iris/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "message",
+          "values": [
+            "0",
+            "?"
+          ],
+          "prefixes": [
+            "iris/00/0/0",
+            "iris/00/0/?"
+          ]
+        }
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  },
+  {
+    "role": "echo",
+    "channel": "echo",
+    "eligible": 21,
+    "pairs": [
+      {
+        "worlds": [
+          "K",
+          "L"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "M"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "K",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "K",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "M"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "0",
+            "1"
+          ],
+          "prefixes": [
+            "echo/0//_",
+            "echo/1//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "N"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "L",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "L",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "M",
+          "N"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "P"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "Q"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "M",
+          "R"
+        ],
+        "first": {
+          "beat": 1,
+          "field": "prefix",
+          "values": [
+            "1",
+            "0"
+          ],
+          "prefixes": [
+            "echo/1//_",
+            "echo/0//_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "P"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "Q"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "01",
+            "00"
+          ],
+          "prefixes": [
+            "echo/01/0/_",
+            "echo/00/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "N",
+          "R"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "P",
+          "Q"
+        ],
+        "first": null
+      },
+      {
+        "worlds": [
+          "P",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/_",
+            "echo/01/0/_"
+          ]
+        }
+      },
+      {
+        "worlds": [
+          "Q",
+          "R"
+        ],
+        "first": {
+          "beat": 2,
+          "field": "prefix",
+          "values": [
+            "00",
+            "01"
+          ],
+          "prefixes": [
+            "echo/00/0/_",
+            "echo/01/0/_"
+          ]
+        }
+      }
+    ],
+    "fields": [
+      "phase",
+      "version",
+      "title",
+      "kind",
+      "revision",
+      "table",
+      "prescribed",
+      "channel",
+      "beat",
+      "submitted",
+      "signal"
+    ]
+  }
+]
